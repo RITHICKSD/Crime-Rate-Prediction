@@ -1,0 +1,501 @@
+Crime_ID	State	District	Crime_Type	Date	Time	Victim_Age	Victim_Gender	Accused_Age	Accused_Gender	Weapon_Used	Latitude	Longitude	Reported_By	Status	Arrest_Made	Crime_Severity	Month	Year	Frequency_Count
+CR1000	Bihar	Muzaffarpur	Theft	01-01-2020	21:10	18-25	Male	18-25	Female	None	18.8617	88.2467	Anonymous	Closed	Yes	High	1	2020	8
+CR1001	Tamil Nadu	Coimbatore	Kidnapping	02-01-2020	00:09	46-60	Female	60+	Male	Gun	35.5707	83.5468	Citizen	Under Investigation	Yes	Low	1	2020	3
+CR1002	Karnataka	Belagavi	Cyber Crime	03-01-2020	19:43	60+	Female	60+	Male	Blunt Object	29.2278	76.9763	Citizen	Closed	No	Medium	1	2020	8
+CR1003	Karnataka	Mysuru	Drug Trafficking	04-01-2020	14:02	36-45	Male	46-60	Male	Poison	25.3611	91.6001	Anonymous	Open	No	Low	1	2020	5
+CR1004	West Bengal	Howrah	Burglary	05-01-2020	04:04	26-35	Male	<18	Female	Gun	12.5245	87.8572	Anonymous	Closed	Yes	Medium	1	2020	1
+CR1005	Bihar	Bhagalpur	Burglary	06-01-2020	07:49	18-25	Female	26-35	Female	Knife	12.5238	72.7159	Citizen	Closed	No	Low	1	2020	7
+CR1006	Punjab	Hoshiarpur	Assault	07-01-2020	20:23	46-60	Female	60+	Male	Blunt Object	9.6844	94.4169	Citizen	Closed	Yes	Low	1	2020	5
+CR1007	Tamil Nadu	Vellore	Assault	08-01-2020	11:24	18-25	Male	26-35	Female	Blunt Object	33.1191	91.8536	Anonymous	Closed	Yes	Low	1	2020	6
+CR1008	Delhi	North Delhi	Domestic Violence	09-01-2020	18:02	46-60	Male	60+	Female	Gun	25.4323	95.5442	Police	Open	No	Low	1	2020	6
+CR1009	Tamil Nadu	Vellore	Fraud	10-01-2020	19:09	26-35	Female	36-45	Female	Gun	28.5341	89.0459	Police	Closed	No	High	1	2020	8
+CR1010	Karnataka	Davangere	Kidnapping	11-01-2020	21:28	60+	Female	60+	Female	Knife	8.597	85.789	Police	Under Investigation	No	Medium	1	2020	9
+CR1011	Uttar Pradesh	Bareilly	Kidnapping	12-01-2020	11:23	36-45	Male	18-25	Female	Gun	36.1274	80.129	Anonymous	Closed	Yes	High	1	2020	2
+CR1012	Tamil Nadu	Coimbatore	Cyber Crime	13-01-2020	14:48	36-45	Female	60+	Male	Knife	32.1408	95.0491	Police	Under Investigation	Yes	Low	1	2020	9
+CR1013	Kerala	Kottayam	Theft	14-01-2020	02:36	<18	Male	60+	Female	Knife	14.1578	93.1159	Anonymous	Open	Yes	Low	1	2020	9
+CR1014	Bihar	Muzaffarpur	Murder	15-01-2020	04:33	<18	Male	<18	Male	Other	13.2729	69.3113	Anonymous	Closed	Yes	Medium	1	2020	7
+CR1015	Uttar Pradesh	Gorakhpur	Robbery	16-01-2020	11:25	60+	Male	26-35	Male	Poison	13.3187	68.7646	Police	Closed	Yes	High	1	2020	1
+CR1016	Karnataka	Mangalore	Assault	17-01-2020	10:41	60+	Male	26-35	Female	None	16.823	78.9174	Citizen	Under Investigation	No	Medium	1	2020	7
+CR1017	Uttar Pradesh	Meerut	Cyber Crime	18-01-2020	08:15	46-60	Female	18-25	Female	None	23.2179	91.506	Citizen	Open	No	Medium	1	2020	5
+CR1018	Punjab	Bathinda	Theft	19-01-2020	03:01	46-60	Female	18-25	Female	Blunt Object	20.5264	96.631	Anonymous	Under Investigation	Yes	Medium	1	2020	6
+CR1019	Tamil Nadu	Madurai	Murder	20-01-2020	23:11	26-35	Female	26-35	Female	Blunt Object	16.4456	72.3621	Police	Open	No	High	1	2020	7
+CR1020	Punjab	Amritsar	Robbery	21-01-2020	15:33	60+	Female	60+	Female	Poison	25.7437	85.2298	Police	Under Investigation	No	Low	1	2020	5
+CR1021	Bihar	Bhagalpur	Robbery	22-01-2020	12:58	18-25	Female	46-60	Female	Knife	12.0453	79.0458	Citizen	Under Investigation	No	Medium	1	2020	7
+CR1022	Maharashtra	Mumbai	Domestic ViolenATAce	23-01-2020	17:07	46-60	Female	36-45	Male	Knife	16.4722	96.1275	Police	Open	Yes	Medium	1	2020	9
+CR1023	Kerala	Alappuzha	Burglary	24-01-2020	08:49	<18	Female	36-45	Male	Gun	18.6245	92.4214	Citizen	Under Investigation	No	Low	1	2020	3
+CR1024	Gujarat	Gandhinagar	Assault	25-01-2020	08:45	36-45	Male	26-35	Male	Poison	21.226	92.3115	Citizen	Open	No	Low	1	2020	8
+CR1025	Maharashtra	Kolhapur	Drug Trafficking	26-01-2020	14:13	26-35	Female	26-35	Male	Other	30.7701	81.5921	Police	Closed	Yes	Low	1	2020	2
+CR1026	Tamil Nadu	Tirunelveli	Theft	27-01-2020	19:18	36-45	Female	<18	Female	None	13.7905	80.0298	Anonymous	Open	No	High	1	2020	7
+CR1027	Tamil Nadu	Chennai	Domestic Violence	28-01-2020	22:58	46-60	Female	36-45	Female	Other	22.9128	75.9288	Police	Open	No	Low	1	2020	2
+CR1028	Punjab	Amritsar	Assault	29-01-2020	15:12	36-45	Male	46-60	Male	Gun	25.18	69.6349	Citizen	Open	Yes	Low	1	2020	4
+CR1029	Bihar	Bhagalpur	Assault	30-01-2020	03:08	26-35	Male	60+	Female	Blunt Object	9.3471	93.0769	Anonymous	Open	Yes	Low	1	2020	7
+CR1030	Punjab	Moga	Robbery	31-01-2020	02:28	26-35	Female	60+	Female	Gun	25.6188	91.5741	Anonymous	Under Investigation	Yes	High	1	2020	3
+CR1031	West Bengal	Malda	Assault	01-02-2020	05:57	<18	Female	36-45	Male	Other	12.9452	96.9918	Anonymous	Open	No	High	2	2020	2
+CR1032	Uttar Pradesh	Varanasi	Kidnapping	02-02-2020	22:28	36-45	Male	<18	Female	Blunt Object	9.8865	96.9025	Anonymous	Open	No	Medium	2	2020	7
+CR1033	Gujarat	Rajkot	Theft	03-02-2020	02:51	<18	Male	18-25	Female	Gun	35.5177	84.1075	Police	Open	No	Low	2	2020	1
+CR1034	Maharashtra	Mumbai	Theft	04-02-2020	21:54	36-45	Male	36-45	Female	None	36.0033	90.3006	Anonymous	Open	Yes	Low	2	2020	8
+CR1035	Uttar Pradesh	Varanasi	Murder	05-02-2020	10:42	18-25	Female	26-35	Male	Knife	31.4435	95.3982	Anonymous	Under Investigation	Yes	Low	2	2020	3
+CR1036	Punjab	Bathinda	Robbery	06-02-2020	11:45	60+	Female	26-35	Male	Knife	16.8338	92.6398	Citizen	Under Investigation	Yes	Low	2	2020	2
+CR1037	Bihar	Purnia	Burglary	07-02-2020	02:35	<18	Female	26-35	Female	Gun	10.8325	75.1731	Anonymous	Open	Yes	Medium	2	2020	3
+CR1038	Punjab	Bathinda	Assault	08-02-2020	17:18	46-60	Female	26-35	Male	Other	27.8428	81.0658	Citizen	Under Investigation	No	Low	2	2020	5
+CR1039	Uttar Pradesh	Gorakhpur	Theft	09-02-2020	09:54	46-60	Female	36-45	Female	Poison	20.7644	71.7456	Police	Open	Yes	High	2	2020	8
+CR1040	West Bengal	Siliguri	Murder	10-02-2020	05:45	46-60	Male	<18	Male	Other	11.5391	95.6675	Anonymous	Open	Yes	Medium	2	2020	7
+CR1041	Tamil Nadu	Tiruchirappalli	Cyber Crime	11-02-2020	22:59	60+	Female	18-25	Male	Other	22.3601	85.5791	Citizen	Closed	No	Medium	2	2020	7
+CR1042	Karnataka	Hubballi	Murder	12-02-2020	22:40	<18	Female	<18	Male	Poison	8.9973	74.6306	Police	Open	No	Low	2	2020	7
+CR1043	Karnataka	Ballari	Fraud	13-02-2020	05:50	<18	Male	36-45	Female	Blunt Object	34.3703	87.4793	Police	Open	Yes	High	2	2020	8
+CR1044	Tamil Nadu	Madurai	Murder	14-02-2020	11:32	<18	Female	46-60	Female	Poison	15.5046	85.9257	Anonymous	Open	No	Low	2	2020	1
+CR1045	Karnataka	Mysuru	Cyber Crime	15-02-2020	07:07	18-25	Female	<18	Male	Other	27.2131	78.3867	Citizen	Under Investigation	No	Low	2	2020	4
+CR1046	Kerala	Thrissur	Assault	16-02-2020	06:50	36-45	Female	60+	Female	Blunt Object	17.0396	71.2932	Anonymous	Under Investigation	Yes	High	2	2020	6
+CR1047	Karnataka	Mangalore	Cyber Crime	17-02-2020	04:15	46-60	Female	18-25	Male	Poison	23.082	87.4756	Citizen	Under Investigation	Yes	Medium	2	2020	9
+CR1048	Bihar	Muzaffarpur	Drug Trafficking	18-02-2020	15:01	18-25	Male	18-25	Female	Poison	23.8546	83.0889	Anonymous	Open	No	High	2	2020	2
+CR1049	Maharashtra	Mumbai	Theft	19-02-2020	11:35	26-35	Male	46-60	Male	Other	13.3608	90.3972	Anonymous	Under Investigation	No	Low	2	2020	1
+CR1050	Maharashtra	Nashik	Murder	20-02-2020	18:23	26-35	Male	60+	Female	None	36.118	83.0847	Police	Closed	No	High	2	2020	2
+CR1051	Karnataka	Bengaluru	Domestic Violence	21-02-2020	14:51	26-35	Male	60+	Female	None	30.4789	92.7133	Citizen	Open	Yes	Medium	2	2020	7
+CR1052	Karnataka	Belagavi	Cyber Crime	22-02-2020	17:08	36-45	Male	<18	Female	Blunt Object	35.2455	84.0053	Citizen	Open	Yes	Low	2	2020	3
+CR1053	Gujarat	Surat	Fraud	23-02-2020	19:56	60+	Female	46-60	Female	Knife	33.95	84.2672	Police	Under Investigation	No	Medium	2	2020	2
+CR1054	Bihar	Begusarai	Drug Trafficking	24-02-2020	02:04	18-25	Female	18-25	Female	Knife	25.3391	93.423	Anonymous	Open	Yes	Medium	2	2020	7
+CR1055	Bihar	Begusarai	Theft	25-02-2020	09:25	46-60	Female	18-25	Male	Knife	34.7344	79.701	Citizen	Under Investigation	No	Low	2	2020	2
+CR1056	Kerala	Thrissur	Fraud	26-02-2020	22:46	60+	Female	26-35	Female	Blunt Object	10.5663	71.8864	Police	Under Investigation	Yes	Low	2	2020	3
+CR1057	West Bengal	Kharagpur	Fraud	27-02-2020	15:33	36-45	Male	46-60	Female	Other	13.6835	68.8347	Police	Closed	Yes	Medium	2	2020	7
+CR1058	Kerala	Kozhikode	Kidnapping	28-02-2020	13:49	60+	Female	<18	Male	Poison	9.3116	89.899	Citizen	Closed	Yes	Medium	2	2020	4
+CR1059	Maharashtra	Amravati	Fraud	29-02-2020	13:52	46-60	Male	60+	Female	Gun	17.4346	85.989	Police	Under Investigation	No	Low	2	2020	1
+CR1060	Gujarat	Gandhinagar	Drug Trafficking	01-03-2020	18:04	<18	Female	<18	Female	Gun	19.2716	88.4183	Citizen	Open	No	High	3	2020	5
+CR1061	Bihar	Begusarai	Theft	02-03-2020	04:20	26-35	Female	60+	Male	Other	15.8691	74.176	Police	Closed	Yes	High	3	2020	9
+CR1062	Uttar Pradesh	Meerut	Theft	03-03-2020	20:04	36-45	Male	26-35	Female	Blunt Object	32.0334	71.9548	Police	Closed	No	Low	3	2020	8
+CR1063	Bihar	Muzaffarpur	Kidnapping	04-03-2020	14:29	<18	Male	46-60	Female	Knife	18.3458	68.4218	Anonymous	Closed	No	High	3	2020	9
+CR1064	Punjab	Amritsar	Theft	05-03-2020	21:33	<18	Female	18-25	Male	Poison	16.1471	78.167	Citizen	Under Investigation	Yes	Medium	3	2020	9
+CR1065	West Bengal	Darjeeling	Robbery	06-03-2020	11:08	18-25	Male	26-35	Female	Gun	23.7382	85.1076	Citizen	Closed	No	Medium	3	2020	7
+CR1066	Karnataka	Ballari	Kidnapping	07-03-2020	17:40	26-35	Female	36-45	Male	Knife	12.0868	79.3751	Citizen	Closed	Yes	High	3	2020	4
+CR1067	Tamil Nadu	Tirunelveli	Cyber Crime	08-03-2020	18:11	26-35	Female	18-25	Male	Poison	31.2637	80.6868	Citizen	Under Investigation	Yes	Low	3	2020	5
+CR1068	Maharashtra	Aurangabad	Burglary	09-03-2020	04:27	46-60	Male	18-25	Female	Poison	10.162	94.2206	Police	Open	No	High	3	2020	1
+CR1069	Karnataka	Belagavi	Drug Trafficking	10-03-2020	16:58	36-45	Female	46-60	Female	Knife	36.6197	78.0994	Police	Closed	No	High	3	2020	1
+CR1070	Karnataka	Shivamogga	Cyber Crime	11-03-2020	01:53	60+	Female	46-60	Female	Other	30.3951	82.9057	Citizen	Closed	No	Low	3	2020	3
+CR1071	Gujarat	Ahmedabad	Fraud	12-03-2020	03:33	<18	Female	46-60	Female	None	13.7628	90.7259	Police	Under Investigation	Yes	High	3	2020	8
+CR1072	Punjab	Amritsar	Kidnapping	13-03-2020	04:19	36-45	Male	60+	Female	None	8.1601	79.4997	Police	Under Investigation	Yes	Medium	3	2020	2
+CR1073	Maharashtra	Aurangabad	Theft	14-03-2020	05:10	<18	Female	46-60	Female	Other	31.6484	86.0405	Citizen	Closed	No	Low	3	2020	4
+CR1074	Bihar	Purnia	Murder	15-03-2020	10:59	18-25	Female	36-45	Female	Gun	28.4989	93.0085	Police	Closed	Yes	High	3	2020	2
+CR1075	Maharashtra	Pune	Domestic Violence	16-03-2020	22:14	60+	Female	<18	Female	Other	29.1412	95.5361	Citizen	Under Investigation	No	Medium	3	2020	5
+CR1076	Gujarat	Jamnagar	Kidnapping	17-03-2020	11:33	60+	Male	18-25	Female	Poison	30.3668	72.2651	Police	Open	Yes	Medium	3	2020	9
+CR1077	Delhi	Rohini	Murder	18-03-2020	09:54	26-35	Male	36-45	Female	Other	10.1473	94.871	Citizen	Open	Yes	Medium	3	2020	1
+CR1078	Karnataka	Bengaluru	Murder	19-03-2020	02:16	<18	Male	<18	Female	None	18.3955	82.2714	Anonymous	Closed	No	Medium	3	2020	5
+CR1079	Karnataka	Hubballi	Robbery	20-03-2020	06:40	<18	Male	60+	Female	Gun	11.3602	75.4891	Police	Under Investigation	No	Medium	3	2020	9
+CR1080	Uttar Pradesh	Varanasi	Fraud	21-03-2020	17:17	60+	Female	60+	Male	Poison	33.03	81.3149	Police	Closed	Yes	Medium	3	2020	1
+CR1081	Karnataka	Bengaluru	Robbery	22-03-2020	04:40	60+	Male	<18	Male	Other	26.0756	96.4209	Citizen	Under Investigation	Yes	Low	3	2020	9
+CR1082	Uttar Pradesh	Bareilly	Burglary	23-03-2020	09:39	36-45	Female	18-25	Female	Gun	17.596	82.2859	Citizen	Closed	Yes	High	3	2020	8
+CR1083	Punjab	Pathankot	Fraud	24-03-2020	17:05	<18	Female	46-60	Male	Gun	9.8432	77.5338	Citizen	Under Investigation	Yes	Low	3	2020	4
+CR1084	Maharashtra	Amravati	Fraud	25-03-2020	16:41	60+	Male	60+	Male	Gun	17.0185	86.3686	Police	Closed	No	Low	3	2020	5
+CR1085	Karnataka	Belagavi	Theft	26-03-2020	05:37	18-25	Female	18-25	Female	Blunt Object	17.4303	74.9642	Citizen	Closed	Yes	Medium	3	2020	5
+CR1086	Gujarat	Gandhinagar	Fraud	27-03-2020	18:09	60+	Female	26-35	Male	Knife	29.1586	70.2	Anonymous	Under Investigation	No	Medium	3	2020	6
+CR1087	Uttar Pradesh	Lucknow	Kidnapping	28-03-2020	05:42	36-45	Male	60+	Male	Knife	26.4892	71.7375	Police	Open	Yes	Low	3	2020	7
+CR1088	Tamil Nadu	Erode	Burglary	29-03-2020	19:46	46-60	Female	46-60	Female	Other	33.7292	71.7133	Police	Under Investigation	Yes	Low	3	2020	8
+CR1089	Tamil Nadu	Salem	Assault	30-03-2020	19:21	46-60	Female	18-25	Male	Poison	21.6942	72.4052	Anonymous	Under Investigation	Yes	Low	3	2020	8
+CR1090	Kerala	Kollam	Drug Trafficking	31-03-2020	18:02	26-35	Female	46-60	Female	Blunt Object	11.4682	72.026	Police	Under Investigation	No	Low	3	2020	2
+CR1091	Bihar	Purnia	Theft	01-04-2020	00:05	<18	Female	36-45	Male	Blunt Object	28.6841	86.5854	Anonymous	Open	No	High	4	2020	9
+CR1092	West Bengal	Howrah	Domestic Violence	02-04-2020	01:41	<18	Male	36-45	Male	Poison	30.0628	73.2745	Police	Closed	No	High	4	2020	7
+CR1093	Delhi	South Delhi	Theft	03-04-2020	18:16	18-25	Male	<18	Female	Blunt Object	24.277	78.0244	Anonymous	Under Investigation	Yes	Medium	4	2020	4
+CR1094	Tamil Nadu	Vellore	Theft	04-04-2020	20:13	60+	Female	<18	Male	Knife	30.358	94.0069	Citizen	Open	Yes	High	4	2020	4
+CR1095	Maharashtra	Aurangabad	Murder	05-04-2020	18:26	26-35	Male	26-35	Male	None	22.3201	81.7449	Citizen	Open	No	Low	4	2020	8
+CR1096	Gujarat	Rajkot	Domestic Violence	06-04-2020	19:40	60+	Female	36-45	Male	Blunt Object	23.1593	87.3592	Police	Closed	Yes	Medium	4	2020	4
+CR1097	Uttar Pradesh	Meerut	Cyber Crime	07-04-2020	00:31	18-25	Female	18-25	Male	None	20.3987	72.9973	Citizen	Closed	Yes	Low	4	2020	6
+CR1098	Gujarat	Junagadh	Cyber Crime	08-04-2020	20:34	46-60	Male	60+	Female	Other	8.7372	73.5764	Police	Open	No	Low	4	2020	5
+CR1099	Punjab	Pathankot	Cyber Crime	09-04-2020	09:41	<18	Female	36-45	Female	Other	11.1289	69.1852	Police	Under Investigation	Yes	High	4	2020	3
+CR1100	Tamil Nadu	Chennai	Burglary	10-04-2020	09:30	60+	Male	26-35	Female	Other	8.9114	72.8991	Anonymous	Closed	Yes	High	4	2020	2
+CR1101	West Bengal	Siliguri	Assault	11-04-2020	07:51	46-60	Male	<18	Male	None	26.4559	76.0791	Citizen	Under Investigation	Yes	High	4	2020	9
+CR1102	Bihar	Purnia	Burglary	12-04-2020	21:25	36-45	Female	60+	Female	Other	17.1163	73.1333	Anonymous	Under Investigation	No	Low	4	2020	9
+CR1103	Uttar Pradesh	Lucknow	Kidnapping	13-04-2020	09:29	60+	Female	46-60	Male	Other	22.7486	70.5724	Citizen	Under Investigation	No	Medium	4	2020	1
+CR1104	Karnataka	Mysuru	Murder	14-04-2020	02:44	<18	Male	46-60	Female	Gun	34.3194	71.4984	Police	Under Investigation	No	Medium	4	2020	3
+CR1105	Bihar	Patna	Domestic Violence	15-04-2020	01:10	26-35	Male	18-25	Male	Gun	15.2295	81.3626	Police	Under Investigation	No	Low	4	2020	8
+CR1106	Kerala	Palakkad	Murder	16-04-2020	14:26	60+	Male	26-35	Male	Blunt Object	19.9011	73.9837	Anonymous	Closed	No	Medium	4	2020	6
+CR1107	Delhi	West Delhi	Drug Trafficking	17-04-2020	15:29	26-35	Male	<18	Male	Knife	29.911	78.5638	Police	Under Investigation	Yes	High	4	2020	5
+CR1108	Delhi	Dwarka	Kidnapping	18-04-2020	06:21	46-60	Female	36-45	Male	Poison	14.6351	82.5991	Citizen	Under Investigation	No	Medium	4	2020	5
+CR1109	Gujarat	Gandhinagar	Burglary	19-04-2020	19:09	60+	Male	60+	Female	None	10.2324	88.0215	Anonymous	Closed	No	High	4	2020	6
+CR1110	Punjab	Moga	Cyber Crime	20-04-2020	10:55	26-35	Male	60+	Male	Blunt Object	16.4028	69.1401	Anonymous	Under Investigation	Yes	Low	4	2020	7
+CR1111	Karnataka	Belagavi	Robbery	21-04-2020	22:20	46-60	Male	36-45	Female	Blunt Object	12.6754	91.1829	Police	Closed	No	Medium	4	2020	1
+CR1112	Uttar Pradesh	Prayagraj	Kidnapping	22-04-2020	23:55	<18	Female	46-60	Male	None	34.9612	86.2091	Police	Under Investigation	Yes	High	4	2020	9
+CR1113	Kerala	Alappuzha	Robbery	23-04-2020	11:25	18-25	Female	18-25	Male	Poison	31.4355	70.371	Anonymous	Closed	No	Medium	4	2020	3
+CR1114	Gujarat	Ahmedabad	Assault	24-04-2020	04:48	60+	Male	26-35	Male	Gun	26.3687	93.3338	Anonymous	Under Investigation	No	Low	4	2020	4
+CR1115	Punjab	Ludhiana	Domestic Violence	25-04-2020	11:32	26-35	Female	<18	Male	Other	33.2724	94.7053	Anonymous	Open	No	Medium	4	2020	1
+CR1116	Karnataka	Mangalore	Burglary	26-04-2020	17:06	26-35	Male	46-60	Male	Poison	31.3065	69.7713	Anonymous	Under Investigation	Yes	Medium	4	2020	3
+CR1117	Bihar	Gaya	Murder	27-04-2020	10:15	60+	Female	46-60	Male	None	13.4105	76.0295	Police	Open	No	Low	4	2020	2
+CR1118	Bihar	Purnia	Cyber Crime	28-04-2020	14:07	26-35	Male	<18	Female	Poison	33.8842	91.3798	Anonymous	Closed	No	Medium	4	2020	2
+CR1119	Kerala	Thiruvananthapuram	Domestic Violence	29-04-2020	08:28	46-60	Male	60+	Female	Knife	23.6409	89.6995	Police	Under Investigation	Yes	High	4	2020	1
+CR1120	West Bengal	Siliguri	Domestic Violence	30-04-2020	07:09	36-45	Male	36-45	Female	Gun	31.4158	73.3511	Citizen	Under Investigation	Yes	Low	4	2020	8
+CR1121	Uttar Pradesh	Lucknow	Drug Trafficking	01-05-2020	03:03	<18	Male	36-45	Female	Blunt Object	33.9866	74.0711	Police	Under Investigation	No	High	5	2020	3
+CR1122	West Bengal	Howrah	Domestic Violence	02-05-2020	09:24	36-45	Female	<18	Female	Gun	17.2221	78.7437	Police	Under Investigation	No	Medium	5	2020	3
+CR1123	Uttar Pradesh	Agra	Kidnapping	03-05-2020	19:26	46-60	Female	18-25	Male	Blunt Object	11.1915	82.0512	Citizen	Under Investigation	No	Low	5	2020	6
+CR1124	Tamil Nadu	Tirunelveli	Kidnapping	04-05-2020	07:55	46-60	Female	46-60	Female	Gun	14.6101	85.9294	Police	Closed	Yes	High	5	2020	8
+CR1125	Maharashtra	Nagpur	Theft	05-05-2020	05:52	<18	Female	18-25	Male	Blunt Object	20.3861	78.6985	Citizen	Open	No	Medium	5	2020	9
+CR1126	Tamil Nadu	Tirunelveli	Drug Trafficking	06-05-2020	10:59	<18	Female	60+	Female	Gun	31.7224	81.4135	Police	Closed	Yes	Low	5	2020	9
+CR1127	Gujarat	Ahmedabad	Domestic Violence	07-05-2020	18:46	46-60	Male	36-45	Female	None	32.9612	89.6767	Citizen	Open	No	High	5	2020	4
+CR1128	Punjab	Bathinda	Robbery	08-05-2020	10:12	36-45	Male	26-35	Female	Blunt Object	8.2016	69.0638	Anonymous	Open	Yes	Medium	5	2020	5
+CR1129	Punjab	Hoshiarpur	Assault	09-05-2020	05:31	46-60	Male	26-35	Female	None	22.8117	75.3207	Police	Closed	Yes	High	5	2020	2
+CR1130	Maharashtra	Mumbai	Murder	10-05-2020	16:29	18-25	Female	26-35	Female	None	20.1049	88.6871	Anonymous	Closed	No	Medium	5	2020	9
+CR1131	Tamil Nadu	Vellore	Burglary	11-05-2020	15:56	<18	Male	18-25	Male	Gun	14.4411	93.961	Police	Under Investigation	Yes	Medium	5	2020	8
+CR1132	Punjab	Bathinda	Burglary	12-05-2020	09:31	<18	Male	26-35	Female	Poison	11.4761	82.8386	Citizen	Under Investigation	No	High	5	2020	3
+CR1133	Gujarat	Surat	Theft	13-05-2020	00:05	18-25	Male	46-60	Female	None	17.7908	83.4313	Citizen	Under Investigation	Yes	Medium	5	2020	9
+CR1134	Tamil Nadu	Chennai	Domestic Violence	14-05-2020	12:32	26-35	Female	46-60	Male	Other	35.3444	71.108	Police	Open	No	Medium	5	2020	3
+CR1135	Delhi	South Delhi	Cyber Crime	15-05-2020	14:15	18-25	Female	26-35	Female	Gun	17.3729	80.975	Police	Closed	No	Medium	5	2020	9
+CR1136	Tamil Nadu	Tiruchirappalli	Fraud	16-05-2020	06:37	<18	Male	<18	Male	Gun	23.0449	83.4459	Police	Closed	Yes	High	5	2020	2
+CR1137	West Bengal	Kolkata	Assault	17-05-2020	11:03	18-25	Female	36-45	Female	Knife	28.3875	75.0316	Anonymous	Closed	Yes	Medium	5	2020	9
+CR1138	West Bengal	Kharagpur	Kidnapping	18-05-2020	01:18	26-35	Female	36-45	Female	Blunt Object	18.5453	75.8081	Citizen	Under Investigation	No	Medium	5	2020	8
+CR1139	Kerala	Thrissur	Theft	19-05-2020	15:38	36-45	Female	60+	Male	Gun	36.1817	78.9412	Police	Open	Yes	High	5	2020	9
+CR1140	Delhi	Rohini	Murder	20-05-2020	20:43	26-35	Male	26-35	Female	Knife	35.911	68.5821	Citizen	Open	No	Low	5	2020	5
+CR1141	Uttar Pradesh	Lucknow	Robbery	21-05-2020	15:18	<18	Male	36-45	Male	Gun	15.3017	77.3403	Police	Open	No	Low	5	2020	2
+CR1142	Karnataka	Davangere	Fraud	22-05-2020	17:00	26-35	Male	36-45	Male	Gun	22.4202	74.132	Citizen	Under Investigation	Yes	Low	5	2020	8
+CR1143	Punjab	Patiala	Burglary	23-05-2020	03:27	<18	Female	18-25	Female	None	16.7255	77.4974	Police	Under Investigation	Yes	High	5	2020	6
+CR1144	Delhi	West Delhi	Burglary	24-05-2020	04:56	36-45	Male	<18	Male	None	16.2604	71.4731	Anonymous	Under Investigation	No	Medium	5	2020	8
+CR1145	Karnataka	Mysuru	Murder	25-05-2020	08:46	18-25	Female	<18	Female	Knife	9.0697	93.8253	Citizen	Open	Yes	High	5	2020	5
+CR1146	Uttar Pradesh	Varanasi	Murder	26-05-2020	11:48	26-35	Male	60+	Female	Other	25.6774	85.2142	Anonymous	Closed	Yes	Low	5	2020	2
+CR1147	West Bengal	Asansol	Cyber Crime	27-05-2020	12:23	18-25	Male	36-45	Male	Knife	22.5777	87.694	Police	Open	Yes	High	5	2020	6
+CR1148	Karnataka	Mangalore	Theft	28-05-2020	01:25	26-35	Female	60+	Female	Poison	9.4929	90.886	Anonymous	Under Investigation	No	Medium	5	2020	5
+CR1149	Maharashtra	Nashik	Theft	29-05-2020	01:36	<18	Male	18-25	Female	Gun	16.0807	82.4548	Citizen	Closed	No	Low	5	2020	5
+CR1150	Gujarat	Rajkot	Assault	30-05-2020	17:12	60+	Female	46-60	Male	None	34.3397	70.5207	Police	Open	No	Medium	5	2020	1
+CR1151	Bihar	Purnia	Kidnapping	31-05-2020	11:35	60+	Male	60+	Male	Other	14.9473	83.5761	Citizen	Closed	Yes	Medium	5	2020	2
+CR1152	Delhi	South Delhi	Kidnapping	01-06-2020	09:04	60+	Female	18-25	Female	Other	12.202	85.0184	Anonymous	Under Investigation	Yes	Medium	6	2020	8
+CR1153	Uttar Pradesh	Bareilly	Robbery	02-06-2020	12:32	36-45	Male	<18	Female	Blunt Object	22.1941	89.6177	Police	Closed	No	Medium	6	2020	3
+CR1154	Kerala	Thiruvananthapuram	Kidnapping	03-06-2020	14:48	18-25	Female	46-60	Female	Poison	36.5839	80.5181	Police	Under Investigation	No	Low	6	2020	3
+CR1155	Karnataka	Ballari	Fraud	04-06-2020	17:17	26-35	Male	60+	Male	Poison	15.0196	71.6998	Anonymous	Open	Yes	Medium	6	2020	8
+CR1156	Maharashtra	Amravati	Fraud	05-06-2020	19:43	<18	Female	46-60	Male	Gun	27.4919	76.2295	Citizen	Open	No	Medium	6	2020	8
+CR1157	Uttar Pradesh	Lucknow	Robbery	06-06-2020	19:07	18-25	Female	46-60	Female	Blunt Object	30.087	78.5294	Police	Closed	Yes	High	6	2020	2
+CR1158	Karnataka	Bengaluru	Murder	07-06-2020	04:06	26-35	Male	36-45	Female	Blunt Object	14.8915	86.7316	Citizen	Under Investigation	Yes	Low	6	2020	8
+CR1159	Karnataka	Shivamogga	Assault	08-06-2020	12:23	<18	Male	36-45	Female	None	29.1183	84.5526	Citizen	Open	No	Low	6	2020	1
+CR1160	Tamil Nadu	Erode	Fraud	09-06-2020	10:35	26-35	Male	46-60	Female	Poison	18.6657	78.3268	Anonymous	Open	No	Medium	6	2020	6
+CR1161	Bihar	Muzaffarpur	Robbery	10-06-2020	11:48	26-35	Male	46-60	Female	Knife	26.3369	96.6089	Police	Under Investigation	Yes	Low	6	2020	8
+CR1162	Karnataka	Bengaluru	Kidnapping	11-06-2020	04:12	26-35	Male	36-45	Female	Poison	26.3724	85.5675	Police	Under Investigation	No	Low	6	2020	3
+CR1163	Gujarat	Rajkot	Fraud	12-06-2020	19:32	<18	Female	60+	Female	None	23.5375	74.8796	Citizen	Open	Yes	Medium	6	2020	8
+CR1164	Punjab	Patiala	Kidnapping	13-06-2020	12:32	18-25	Female	18-25	Male	Blunt Object	10.6184	70.9517	Citizen	Closed	Yes	High	6	2020	1
+CR1165	Tamil Nadu	Madurai	Theft	14-06-2020	01:02	18-25	Female	26-35	Male	None	32.2238	72.4329	Citizen	Closed	Yes	Medium	6	2020	9
+CR1166	Karnataka	Davangere	Burglary	15-06-2020	01:08	36-45	Male	26-35	Male	None	17.3026	75.1328	Police	Under Investigation	Yes	High	6	2020	9
+CR1167	Bihar	Purnia	Cyber Crime	16-06-2020	22:21	36-45	Female	<18	Male	None	13.409	72.6598	Citizen	Closed	No	Low	6	2020	5
+CR1168	Karnataka	Shivamogga	Theft	17-06-2020	15:33	18-25	Female	46-60	Male	Blunt Object	9.1825	73.4104	Citizen	Closed	No	High	6	2020	4
+CR1169	Kerala	Palakkad	Burglary	18-06-2020	14:09	<18	Female	36-45	Female	Other	25.1359	76.2678	Citizen	Open	No	Medium	6	2020	6
+CR1170	Gujarat	Junagadh	Robbery	19-06-2020	19:57	18-25	Male	18-25	Female	Gun	27.6494	73.0278	Police	Closed	No	High	6	2020	7
+CR1171	Uttar Pradesh	Kanpur	Assault	20-06-2020	16:08	60+	Female	46-60	Female	Knife	8.481	94.0062	Anonymous	Under Investigation	Yes	Medium	6	2020	5
+CR1172	Delhi	South Delhi	Robbery	21-06-2020	10:59	18-25	Male	18-25	Male	Knife	22.8507	70.3268	Citizen	Open	No	Medium	6	2020	9
+CR1173	West Bengal	Asansol	Burglary	22-06-2020	19:20	36-45	Male	36-45	Male	Other	14.5684	83.2108	Anonymous	Under Investigation	No	Medium	6	2020	3
+CR1174	Punjab	Hoshiarpur	Theft	23-06-2020	05:25	46-60	Male	46-60	Male	Other	26.71	79.9015	Citizen	Under Investigation	Yes	High	6	2020	7
+CR1175	Kerala	Thiruvananthapuram	Murder	24-06-2020	19:47	18-25	Female	60+	Female	Gun	13.0566	96.489	Anonymous	Under Investigation	No	Low	6	2020	5
+CR1176	Tamil Nadu	Salem	Assault	25-06-2020	09:37	26-35	Female	46-60	Male	Blunt Object	28.0372	71.2491	Anonymous	Under Investigation	No	High	6	2020	7
+CR1177	Delhi	Central Delhi	Burglary	26-06-2020	10:32	46-60	Male	36-45	Male	Blunt Object	19.2153	79.5378	Anonymous	Under Investigation	No	Medium	6	2020	2
+CR1178	Delhi	Dwarka	Murder	27-06-2020	16:34	60+	Female	60+	Female	Gun	35.1652	96.1146	Police	Open	Yes	Medium	6	2020	4
+CR1179	Delhi	Shahdara	Cyber Crime	28-06-2020	15:45	60+	Female	60+	Female	Poison	11.9881	93.0997	Citizen	Under Investigation	Yes	High	6	2020	2
+CR1180	West Bengal	Durgapur	Domestic Violence	29-06-2020	18:19	<18	Female	60+	Female	None	17.8909	91.6951	Police	Closed	No	Medium	6	2020	7
+CR1181	Bihar	Patna	Domestic Violence	30-06-2020	15:52	18-25	Female	18-25	Female	Poison	11.2907	75.4792	Police	Closed	Yes	Medium	6	2020	2
+CR1182	Gujarat	Bhavnagar	Theft	01-07-2020	00:23	60+	Male	<18	Female	None	34.8161	72.9557	Anonymous	Open	Yes	Medium	7	2020	1
+CR1183	Tamil Nadu	Tiruchirappalli	Domestic Violence	02-07-2020	10:43	18-25	Female	<18	Female	Poison	33.4428	87.3907	Citizen	Closed	No	Medium	7	2020	9
+CR1184	Delhi	North Delhi	Theft	03-07-2020	03:26	18-25	Male	18-25	Female	Other	15.4803	94.9519	Police	Closed	Yes	Medium	7	2020	1
+CR1185	Maharashtra	Mumbai	Theft	04-07-2020	18:19	60+	Male	46-60	Male	None	27.1395	84.1461	Citizen	Open	No	High	7	2020	8
+CR1186	Punjab	Jalandhar	Drug Trafficking	05-07-2020	23:55	60+	Male	46-60	Female	Gun	31.6994	84.5768	Anonymous	Open	Yes	High	7	2020	2
+CR1187	Karnataka	Mangalore	Domestic Violence	06-07-2020	22:40	18-25	Female	18-25	Male	Blunt Object	24.1008	76.1194	Citizen	Open	No	High	7	2020	8
+CR1188	Kerala	Palakkad	Cyber Crime	07-07-2020	00:38	46-60	Male	46-60	Female	Knife	23.3599	90.3153	Citizen	Closed	Yes	Medium	7	2020	3
+CR1189	Delhi	East Delhi	Cyber Crime	08-07-2020	15:16	26-35	Female	26-35	Male	Gun	15.0137	73.4243	Police	Under Investigation	Yes	Low	7	2020	6
+CR1190	Delhi	West Delhi	Murder	09-07-2020	20:50	36-45	Male	<18	Male	Poison	10.7	77.3867	Police	Under Investigation	Yes	Low	7	2020	3
+CR1191	Karnataka	Hubballi	Fraud	10-07-2020	18:36	18-25	Female	26-35	Female	None	34.0193	80.3377	Police	Closed	No	High	7	2020	7
+CR1192	Karnataka	Mysuru	Assault	11-07-2020	07:46	26-35	Male	46-60	Male	Blunt Object	34.1121	82.7207	Anonymous	Open	No	Medium	7	2020	9
+CR1193	Gujarat	Vadodara	Theft	12-07-2020	01:37	46-60	Male	18-25	Male	Blunt Object	26.3599	75.0299	Anonymous	Under Investigation	No	Low	7	2020	2
+CR1194	Delhi	North Delhi	Burglary	13-07-2020	15:10	26-35	Male	46-60	Female	Other	17.8319	71.3303	Police	Under Investigation	Yes	High	7	2020	5
+CR1195	Punjab	Ludhiana	Domestic Violence	14-07-2020	16:40	<18	Female	18-25	Male	Knife	18.1271	85.708	Citizen	Under Investigation	No	Low	7	2020	6
+CR1196	Uttar Pradesh	Lucknow	Kidnapping	15-07-2020	23:39	36-45	Female	18-25	Female	Knife	29.0527	76.3703	Police	Closed	Yes	High	7	2020	4
+CR1197	Tamil Nadu	Tirunelveli	Domestic Violence	16-07-2020	12:09	36-45	Female	18-25	Male	Gun	34.0162	84.8559	Police	Under Investigation	Yes	Low	7	2020	4
+CR1198	Gujarat	Ahmedabad	Drug Trafficking	17-07-2020	21:15	36-45	Male	60+	Male	Gun	33.7255	72.4765	Citizen	Under Investigation	Yes	Medium	7	2020	4
+CR1199	Punjab	Pathankot	Theft	18-07-2020	01:36	46-60	Male	26-35	Female	Gun	30.6164	81.9531	Anonymous	Open	No	Low	7	2020	2
+CR1200	Gujarat	Surat	Domestic Violence	19-07-2020	22:07	36-45	Male	60+	Female	Gun	26.6189	83.4451	Anonymous	Under Investigation	Yes	High	7	2020	4
+CR1201	Gujarat	Ahmedabad	Robbery	20-07-2020	06:01	60+	Male	36-45	Female	Blunt Object	10.4401	69.5029	Police	Under Investigation	Yes	Medium	7	2020	1
+CR1202	Punjab	Ludhiana	Cyber Crime	21-07-2020	14:20	26-35	Female	60+	Male	Gun	12.6872	77.7615	Anonymous	Under Investigation	Yes	Low	7	2020	6
+CR1203	Kerala	Kozhikode	Cyber Crime	22-07-2020	13:09	46-60	Female	<18	Female	None	34.0581	71.898	Citizen	Under Investigation	Yes	High	7	2020	1
+CR1204	Delhi	South Delhi	Burglary	23-07-2020	13:44	26-35	Male	60+	Female	Other	25.5864	69.8379	Police	Open	No	Medium	7	2020	6
+CR1205	Karnataka	Bengaluru	Burglary	24-07-2020	06:26	18-25	Male	36-45	Female	None	8.2667	96.7088	Anonymous	Under Investigation	Yes	Low	7	2020	1
+CR1206	Delhi	Central Delhi	Burglary	25-07-2020	16:49	46-60	Male	60+	Female	Blunt Object	10.9427	77.3483	Anonymous	Under Investigation	No	High	7	2020	6
+CR1207	Tamil Nadu	Chennai	Burglary	26-07-2020	19:58	46-60	Male	26-35	Male	Other	27.2416	91.4864	Police	Closed	No	Medium	7	2020	8
+CR1208	Maharashtra	Aurangabad	Assault	27-07-2020	15:55	46-60	Female	18-25	Female	None	8.1468	75.3846	Anonymous	Open	No	Medium	7	2020	2
+CR1209	Gujarat	Vadodara	Cyber Crime	28-07-2020	23:46	26-35	Female	<18	Female	Gun	12.6634	87.7636	Anonymous	Under Investigation	Yes	Low	7	2020	2
+CR1210	Karnataka	Belagavi	Assault	29-07-2020	01:45	26-35	Male	60+	Female	Knife	23.9133	90.0466	Police	Under Investigation	No	Medium	7	2020	4
+CR1211	West Bengal	Asansol	Cyber Crime	30-07-2020	04:33	36-45	Male	<18	Male	Poison	28.065	85.2735	Citizen	Under Investigation	No	Medium	7	2020	3
+CR1212	Delhi	West Delhi	Drug Trafficking	31-07-2020	06:35	18-25	Male	18-25	Male	Blunt Object	26.9069	81.6757	Anonymous	Under Investigation	No	Medium	7	2020	4
+CR1213	Delhi	East Delhi	Burglary	01-08-2020	10:42	36-45	Male	26-35	Female	Other	14.5038	79.9434	Police	Closed	No	High	8	2020	7
+CR1214	Gujarat	Bhavnagar	Murder	02-08-2020	15:33	46-60	Male	36-45	Female	Poison	28.6532	78.1172	Police	Under Investigation	No	Low	8	2020	1
+CR1215	Gujarat	Jamnagar	Domestic Violence	03-08-2020	12:20	46-60	Female	60+	Female	Knife	14.8802	94.9563	Anonymous	Closed	Yes	Low	8	2020	6
+CR1216	Uttar Pradesh	Lucknow	Domestic Violence	04-08-2020	05:29	<18	Female	26-35	Male	Gun	17.4366	92.088	Anonymous	Open	No	High	8	2020	3
+CR1217	West Bengal	Siliguri	Robbery	05-08-2020	17:21	60+	Female	18-25	Female	Knife	29.6483	95.9858	Anonymous	Under Investigation	Yes	High	8	2020	7
+CR1218	Kerala	Thiruvananthapuram	Assault	06-08-2020	17:22	26-35	Male	46-60	Female	Knife	26.8394	71.6046	Anonymous	Closed	Yes	Medium	8	2020	2
+CR1219	Karnataka	Mangalore	Assault	07-08-2020	21:49	26-35	Female	46-60	Male	Other	32.6275	89.1952	Citizen	Open	No	Low	8	2020	2
+CR1220	Gujarat	Bhavnagar	Kidnapping	08-08-2020	23:43	36-45	Male	26-35	Male	Blunt Object	27.0708	95.2119	Citizen	Closed	Yes	High	8	2020	4
+CR1221	Uttar Pradesh	Agra	Murder	09-08-2020	20:51	60+	Male	36-45	Female	Knife	24.4809	73.2558	Citizen	Closed	No	High	8	2020	1
+CR1222	Uttar Pradesh	Prayagraj	Kidnapping	10-08-2020	22:16	46-60	Male	18-25	Female	None	10.7166	69.9284	Anonymous	Closed	Yes	Medium	8	2020	3
+CR1223	West Bengal	Kharagpur	Assault	11-08-2020	19:30	36-45	Male	36-45	Male	Poison	18.6638	89.4925	Anonymous	Closed	Yes	High	8	2020	9
+CR1224	Tamil Nadu	Erode	Murder	12-08-2020	06:15	46-60	Female	<18	Male	Knife	15.6909	84.6597	Anonymous	Under Investigation	No	Medium	8	2020	7
+CR1225	Uttar Pradesh	Gorakhpur	Fraud	13-08-2020	08:35	26-35	Female	18-25	Female	Gun	15.0757	92.413	Police	Open	Yes	Medium	8	2020	7
+CR1226	Uttar Pradesh	Bareilly	Murder	14-08-2020	09:14	60+	Male	46-60	Male	Knife	36.2173	72.0534	Anonymous	Closed	No	High	8	2020	4
+CR1227	Punjab	Amritsar	Murder	15-08-2020	09:49	36-45	Female	18-25	Male	Blunt Object	19.3998	91.0628	Police	Open	No	Medium	8	2020	2
+CR1228	Kerala	Kochi	Fraud	16-08-2020	09:45	36-45	Male	46-60	Female	Other	33.8694	73.8472	Police	Under Investigation	No	Medium	8	2020	4
+CR1229	Gujarat	Vadodara	Drug Trafficking	17-08-2020	06:44	<18	Male	26-35	Female	Gun	26.303	72.746	Anonymous	Closed	Yes	Medium	8	2020	6
+CR1230	Tamil Nadu	Tirunelveli	Cyber Crime	18-08-2020	22:31	46-60	Male	46-60	Female	Gun	31.0495	72.7637	Citizen	Closed	No	Medium	8	2020	3
+CR1231	Kerala	Kollam	Kidnapping	19-08-2020	10:30	36-45	Female	<18	Female	Gun	22.5765	91.6227	Police	Open	No	Medium	8	2020	1
+CR1232	Uttar Pradesh	Agra	Kidnapping	20-08-2020	11:35	26-35	Male	36-45	Female	Blunt Object	24.7302	87.2907	Citizen	Under Investigation	Yes	Low	8	2020	8
+CR1233	Bihar	Darbhanga	Domestic Violence	21-08-2020	23:17	36-45	Male	36-45	Male	Knife	22.283	83.1689	Police	Closed	Yes	Low	8	2020	5
+CR1234	Karnataka	Davangere	Kidnapping	22-08-2020	09:07	<18	Female	26-35	Female	Other	13.662	78.4061	Police	Open	Yes	High	8	2020	5
+CR1235	Kerala	Palakkad	Assault	23-08-2020	18:43	60+	Male	60+	Male	Knife	28.9511	93.4388	Anonymous	Open	No	Low	8	2020	4
+CR1236	Punjab	Amritsar	Theft	24-08-2020	17:24	46-60	Male	26-35	Male	Blunt Object	16.1424	79.3809	Citizen	Under Investigation	Yes	Medium	8	2020	6
+CR1237	Karnataka	Ballari	Fraud	25-08-2020	12:52	26-35	Female	<18	Male	Other	8.7052	91.6814	Anonymous	Closed	Yes	Low	8	2020	3
+CR1238	Uttar Pradesh	Varanasi	Burglary	26-08-2020	11:49	46-60	Female	18-25	Female	Gun	26.7187	80.7349	Citizen	Under Investigation	No	High	8	2020	9
+CR1239	Bihar	Patna	Robbery	27-08-2020	04:18	60+	Male	26-35	Male	None	13.1362	78.9314	Citizen	Under Investigation	Yes	Low	8	2020	5
+CR1240	Delhi	Dwarka	Theft	28-08-2020	01:18	26-35	Female	<18	Male	Other	35.2733	81.4177	Citizen	Under Investigation	No	Low	8	2020	3
+CR1241	Uttar Pradesh	Agra	Cyber Crime	29-08-2020	22:05	<18	Male	18-25	Male	Blunt Object	35.6639	76.74	Anonymous	Closed	No	Medium	8	2020	1
+CR1242	Uttar Pradesh	Prayagraj	Burglary	30-08-2020	11:59	18-25	Female	46-60	Female	Gun	34.5311	89.6807	Citizen	Under Investigation	Yes	High	8	2020	6
+CR1243	Gujarat	Jamnagar	Fraud	31-08-2020	14:41	36-45	Female	18-25	Male	None	18.7346	82.5789	Anonymous	Closed	Yes	Medium	8	2020	2
+CR1244	Karnataka	Belagavi	Theft	01-09-2020	08:47	36-45	Female	46-60	Female	Other	8.4482	74.7342	Citizen	Closed	No	Low	9	2020	3
+CR1245	West Bengal	Kolkata	Domestic Violence	02-09-2020	15:13	36-45	Male	36-45	Female	Poison	34.9212	94.0877	Police	Open	Yes	Medium	9	2020	1
+CR1246	Karnataka	Belagavi	Theft	03-09-2020	06:52	36-45	Female	18-25	Male	Gun	20.4173	79.1328	Police	Open	No	Medium	9	2020	9
+CR1247	Maharashtra	Mumbai	Domestic Violence	04-09-2020	17:17	26-35	Male	46-60	Male	Blunt Object	36.033	83.763	Police	Closed	No	Low	9	2020	8
+CR1248	Bihar	Darbhanga	Domestic Violence	05-09-2020	17:44	26-35	Male	26-35	Female	Blunt Object	35.945	94.2877	Anonymous	Closed	No	Low	9	2020	2
+CR1249	Karnataka	Davangere	Kidnapping	06-09-2020	08:08	46-60	Female	<18	Male	Blunt Object	32.7373	86.1029	Police	Closed	Yes	Low	9	2020	8
+CR1250	Maharashtra	Kolhapur	Cyber Crime	07-09-2020	03:39	36-45	Male	26-35	Female	Blunt Object	16.539	71.39	Police	Under Investigation	Yes	High	9	2020	9
+CR1251	West Bengal	Malda	Fraud	08-09-2020	23:37	36-45	Male	36-45	Female	Blunt Object	19.1678	95.2551	Citizen	Open	Yes	Medium	9	2020	1
+CR1252	Tamil Nadu	Madurai	Cyber Crime	09-09-2020	07:15	26-35	Female	18-25	Male	Blunt Object	32.683	86.2035	Anonymous	Under Investigation	No	Medium	9	2020	5
+CR1253	Delhi	Shahdara	Murder	10-09-2020	01:42	<18	Female	46-60	Male	Gun	17.1907	77.7123	Anonymous	Open	Yes	Medium	9	2020	8
+CR1254	Gujarat	Bhavnagar	Domestic Violence	11-09-2020	16:14	<18	Male	18-25	Male	None	12.9153	72.0389	Anonymous	Open	Yes	Medium	9	2020	2
+CR1255	Gujarat	Vadodara	Fraud	12-09-2020	20:14	26-35	Male	18-25	Male	Blunt Object	24.1472	91.0267	Police	Closed	Yes	Low	9	2020	4
+CR1256	Tamil Nadu	Madurai	Domestic Violence	13-09-2020	01:06	60+	Male	46-60	Male	Poison	35.1485	85.9821	Anonymous	Closed	No	Low	9	2020	7
+CR1257	Karnataka	Belagavi	Kidnapping	14-09-2020	13:21	<18	Male	36-45	Male	None	28.1849	83.4704	Anonymous	Under Investigation	No	Low	9	2020	3
+CR1258	Karnataka	Bengaluru	Burglary	15-09-2020	22:30	60+	Female	26-35	Female	None	24.5318	93.9229	Anonymous	Open	Yes	Low	9	2020	5
+CR1259	Gujarat	Bhavnagar	Fraud	16-09-2020	03:43	<18	Female	60+	Male	Gun	10.8181	90.8693	Citizen	Open	Yes	High	9	2020	8
+CR1260	Punjab	Hoshiarpur	Assault	17-09-2020	04:00	18-25	Male	60+	Female	Gun	25.8352	72.3986	Police	Under Investigation	Yes	Medium	9	2020	3
+CR1261	Punjab	Amritsar	Theft	18-09-2020	17:59	26-35	Male	26-35	Male	Knife	36.7116	77.0399	Citizen	Closed	Yes	Low	9	2020	4
+CR1262	Maharashtra	Nagpur	Assault	19-09-2020	05:26	18-25	Female	60+	Female	Poison	12.0624	75.2062	Police	Open	No	High	9	2020	9
+CR1263	Kerala	Thiruvananthapuram	Domestic Violence	20-09-2020	20:59	26-35	Male	26-35	Female	Other	23.0316	89.5744	Citizen	Open	No	High	9	2020	7
+CR1264	Punjab	Ludhiana	Burglary	21-09-2020	15:30	26-35	Male	18-25	Male	None	33.4438	68.9724	Police	Open	Yes	Medium	9	2020	1
+CR1265	West Bengal	Durgapur	Murder	22-09-2020	20:12	26-35	Male	60+	Male	None	29.4823	84.5268	Anonymous	Closed	No	Low	9	2020	4
+CR1266	Bihar	Purnia	Cyber Crime	23-09-2020	09:20	46-60	Male	60+	Male	Knife	28.2135	90.1113	Citizen	Open	No	High	9	2020	4
+CR1267	Gujarat	Ahmedabad	Assault	24-09-2020	09:41	18-25	Female	26-35	Female	Other	28.372	93.4262	Police	Open	No	Low	9	2020	9
+CR1268	Bihar	Bhagalpur	Robbery	25-09-2020	01:58	18-25	Male	18-25	Male	Other	18.4252	77.9204	Citizen	Open	No	Medium	9	2020	6
+CR1269	Tamil Nadu	Chennai	Fraud	26-09-2020	02:41	46-60	Female	46-60	Female	None	16.5142	91.8165	Anonymous	Under Investigation	Yes	High	9	2020	9
+CR1270	Punjab	Ludhiana	Fraud	27-09-2020	18:14	<18	Male	<18	Female	Knife	31.4715	71.2083	Citizen	Open	Yes	High	9	2020	6
+CR1271	Karnataka	Hubballi	Cyber Crime	28-09-2020	17:47	60+	Male	46-60	Female	None	31.4933	92.5471	Citizen	Under Investigation	Yes	Medium	9	2020	6
+CR1272	Bihar	Darbhanga	Assault	29-09-2020	23:54	36-45	Male	36-45	Male	Gun	33.1451	71.6972	Anonymous	Closed	Yes	Medium	9	2020	5
+CR1273	Gujarat	Jamnagar	Burglary	30-09-2020	01:58	46-60	Female	18-25	Female	Gun	34.484	79.5213	Anonymous	Open	Yes	Medium	9	2020	5
+CR1274	Kerala	Thiruvananthapuram	Robbery	01-10-2020	05:26	<18	Male	26-35	Male	Knife	22.8289	91.1216	Citizen	Closed	Yes	Low	10	2020	2
+CR1275	Kerala	Kottayam	Fraud	02-10-2020	05:59	60+	Male	36-45	Female	None	22.544	72.3476	Citizen	Under Investigation	Yes	High	10	2020	8
+CR1276	Kerala	Thrissur	Burglary	03-10-2020	01:53	18-25	Male	<18	Male	None	31.1506	74.6483	Anonymous	Closed	No	High	10	2020	8
+CR1277	Uttar Pradesh	Lucknow	Cyber Crime	04-10-2020	12:50	18-25	Male	60+	Male	Blunt Object	26.849	88.9453	Police	Closed	Yes	Low	10	2020	1
+CR1278	Karnataka	Hubballi	Murder	05-10-2020	15:11	<18	Female	18-25	Male	None	28.357	88.8811	Anonymous	Under Investigation	Yes	Low	10	2020	8
+CR1279	Bihar	Muzaffarpur	Kidnapping	06-10-2020	23:55	36-45	Female	36-45	Female	Knife	31.078	86.5933	Citizen	Open	Yes	High	10	2020	5
+CR1280	West Bengal	Howrah	Theft	07-10-2020	09:56	60+	Female	<18	Male	Poison	33.8102	88.1245	Citizen	Open	Yes	High	10	2020	2
+CR1281	Karnataka	Shivamogga	Theft	08-10-2020	01:00	18-25	Female	60+	Female	None	17.8019	83.739	Anonymous	Closed	No	Medium	10	2020	2
+CR1282	Bihar	Muzaffarpur	Kidnapping	09-10-2020	09:36	26-35	Female	36-45	Male	None	18.8919	75.3022	Citizen	Open	Yes	High	10	2020	6
+CR1283	Karnataka	Mangalore	Robbery	10-10-2020	19:06	18-25	Female	36-45	Female	Gun	10.7255	78.0252	Citizen	Under Investigation	Yes	High	10	2020	9
+CR1284	Delhi	Rohini	Murder	11-10-2020	10:18	36-45	Female	<18	Female	None	24.7701	73.2663	Citizen	Closed	No	High	10	2020	1
+CR1285	Gujarat	Bhavnagar	Kidnapping	12-10-2020	14:41	26-35	Male	46-60	Female	Gun	9.0423	94.3451	Police	Closed	Yes	Low	10	2020	6
+CR1286	Punjab	Jalandhar	Drug Trafficking	13-10-2020	17:33	<18	Female	26-35	Female	Poison	21.5023	84.9184	Police	Open	Yes	High	10	2020	9
+CR1287	Tamil Nadu	Tiruchirappalli	Domestic Violence	14-10-2020	15:56	36-45	Male	26-35	Female	Other	23.7367	79.6247	Citizen	Under Investigation	Yes	Low	10	2020	8
+CR1288	Delhi	North Delhi	Burglary	15-10-2020	04:54	18-25	Female	36-45	Male	Poison	16.3097	81.3982	Police	Under Investigation	Yes	Low	10	2020	6
+CR1289	Karnataka	Ballari	Cyber Crime	16-10-2020	16:29	36-45	Female	26-35	Female	Poison	25.1342	95.4712	Anonymous	Open	Yes	High	10	2020	3
+CR1290	Tamil Nadu	Vellore	Assault	17-10-2020	08:12	26-35	Male	<18	Male	Gun	8.8845	72.4472	Citizen	Closed	Yes	Low	10	2020	8
+CR1291	West Bengal	Kharagpur	Burglary	18-10-2020	03:21	46-60	Male	46-60	Male	Poison	9.0831	85.0007	Citizen	Under Investigation	No	Medium	10	2020	9
+CR1292	Bihar	Gaya	Drug Trafficking	19-10-2020	05:46	18-25	Male	36-45	Female	Poison	31.8554	82.6708	Citizen	Under Investigation	No	Medium	10	2020	1
+CR1293	Karnataka	Bengaluru	Kidnapping	20-10-2020	14:41	46-60	Male	18-25	Female	None	18.4455	85.7322	Police	Closed	Yes	High	10	2020	9
+CR1294	West Bengal	Asansol	Burglary	21-10-2020	08:45	46-60	Female	36-45	Male	Other	11.6848	68.5252	Citizen	Open	No	Low	10	2020	6
+CR1295	Uttar Pradesh	Varanasi	Cyber Crime	22-10-2020	05:00	<18	Female	36-45	Male	Gun	23.1451	93.2916	Police	Open	Yes	Medium	10	2020	6
+CR1296	Delhi	West Delhi	Drug Trafficking	23-10-2020	23:21	<18	Male	18-25	Female	Gun	30.3298	95.0314	Anonymous	Under Investigation	Yes	Low	10	2020	4
+CR1297	Tamil Nadu	Coimbatore	Burglary	24-10-2020	09:36	60+	Female	36-45	Male	Blunt Object	14.2588	84.3889	Citizen	Open	No	Low	10	2020	1
+CR1298	Tamil Nadu	Tiruchirappalli	Burglary	25-10-2020	21:48	18-25	Female	<18	Female	Blunt Object	26.0638	88.2029	Anonymous	Closed	No	High	10	2020	8
+CR1299	Punjab	Bathinda	Murder	26-10-2020	06:11	18-25	Female	46-60	Female	Gun	10.4751	94.7525	Police	Closed	No	Medium	10	2020	2
+CR1300	Gujarat	Ahmedabad	Domestic Violence	27-10-2020	19:54	26-35	Female	<18	Female	Blunt Object	9.4988	88.5099	Anonymous	Under Investigation	Yes	Low	10	2020	1
+CR1301	Uttar Pradesh	Bareilly	Kidnapping	28-10-2020	20:57	18-25	Female	46-60	Female	Gun	23.4093	72.4236	Anonymous	Under Investigation	No	Medium	10	2020	2
+CR1302	Punjab	Patiala	Domestic Violence	29-10-2020	12:52	60+	Male	<18	Female	Knife	23.6784	84.7124	Anonymous	Closed	No	Medium	10	2020	1
+CR1303	Uttar Pradesh	Meerut	Murder	30-10-2020	13:32	36-45	Female	<18	Male	Knife	26.4855	85.5947	Police	Under Investigation	Yes	Medium	10	2020	1
+CR1304	Kerala	Alappuzha	Kidnapping	31-10-2020	10:05	36-45	Male	<18	Female	Blunt Object	29.0566	80.2998	Citizen	Open	No	High	10	2020	9
+CR1305	Kerala	Alappuzha	Cyber Crime	01-11-2020	12:42	36-45	Female	18-25	Male	Gun	36.2997	89.3569	Citizen	Closed	No	Low	11	2020	1
+CR1306	Maharashtra	Amravati	Kidnapping	02-11-2020	03:11	36-45	Female	18-25	Male	Knife	22.9727	95.0966	Police	Open	No	Medium	11	2020	4
+CR1307	Punjab	Hoshiarpur	Fraud	03-11-2020	04:30	36-45	Male	18-25	Female	Gun	17.3657	94.8415	Citizen	Closed	Yes	High	11	2020	6
+CR1308	West Bengal	Asansol	Burglary	04-11-2020	10:59	26-35	Female	36-45	Female	Poison	31.0604	81.0743	Anonymous	Under Investigation	No	High	11	2020	7
+CR1309	Punjab	Amritsar	Burglary	05-11-2020	07:00	60+	Male	18-25	Female	Poison	15.8541	71.2839	Police	Closed	Yes	High	11	2020	2
+CR1310	Punjab	Hoshiarpur	Assault	06-11-2020	08:24	36-45	Female	46-60	Female	Gun	20.7302	96.5604	Citizen	Closed	Yes	High	11	2020	6
+CR1311	Karnataka	Mysuru	Robbery	07-11-2020	07:28	46-60	Female	18-25	Male	Knife	10.2752	92.328	Police	Closed	No	Medium	11	2020	7
+CR1312	Karnataka	Shivamogga	Drug Trafficking	08-11-2020	08:21	46-60	Male	<18	Male	None	8.7352	71.6152	Anonymous	Open	Yes	High	11	2020	2
+CR1313	Kerala	Kollam	Fraud	09-11-2020	09:37	18-25	Female	26-35	Male	None	35.9168	94.7044	Anonymous	Closed	Yes	High	11	2020	2
+CR1314	West Bengal	Siliguri	Robbery	10-11-2020	23:36	36-45	Female	18-25	Male	Gun	32.2434	93.227	Anonymous	Under Investigation	Yes	Low	11	2020	7
+CR1315	Punjab	Bathinda	Assault	11-11-2020	00:16	<18	Male	60+	Male	Poison	28.1833	83.0463	Anonymous	Closed	No	High	11	2020	1
+CR1316	Delhi	East Delhi	Theft	12-11-2020	20:23	<18	Female	18-25	Male	Other	19.8596	85.147	Police	Under Investigation	No	Medium	11	2020	8
+CR1317	Bihar	Bhagalpur	Domestic Violence	13-11-2020	22:15	<18	Female	<18	Male	None	13.0255	79.5711	Police	Closed	Yes	High	11	2020	3
+CR1318	Kerala	Thrissur	Assault	14-11-2020	01:42	18-25	Female	46-60	Male	Poison	12.5367	69.5881	Citizen	Closed	No	Medium	11	2020	6
+CR1319	Gujarat	Vadodara	Murder	15-11-2020	03:29	18-25	Female	60+	Female	Gun	15.257	77.7207	Citizen	Under Investigation	Yes	High	11	2020	9
+CR1320	Punjab	Ludhiana	Domestic Violence	16-11-2020	09:10	46-60	Male	60+	Male	Other	23.9276	91.2828	Citizen	Open	Yes	High	11	2020	6
+CR1321	Gujarat	Bhavnagar	Domestic Violence	17-11-2020	12:43	36-45	Female	46-60	Male	Other	28.7233	68.1343	Citizen	Open	No	High	11	2020	9
+CR1322	Punjab	Pathankot	Theft	18-11-2020	16:59	26-35	Female	<18	Male	Knife	27.1457	77.6715	Anonymous	Under Investigation	Yes	Low	11	2020	7
+CR1323	Punjab	Patiala	Burglary	19-11-2020	22:49	<18	Female	<18	Male	Poison	16.1181	79.5469	Citizen	Under Investigation	No	Medium	11	2020	9
+CR1324	Tamil Nadu	Chennai	Murder	20-11-2020	09:44	26-35	Female	36-45	Female	Knife	35.6911	83.5845	Anonymous	Closed	Yes	Low	11	2020	2
+CR1325	West Bengal	Siliguri	Assault	21-11-2020	03:40	18-25	Male	46-60	Male	None	29.399	94.6758	Citizen	Closed	No	High	11	2020	8
+CR1326	Maharashtra	Aurangabad	Burglary	22-11-2020	09:23	36-45	Female	<18	Female	Gun	24.0763	78.044	Citizen	Closed	Yes	Medium	11	2020	8
+CR1327	Gujarat	Junagadh	Assault	23-11-2020	19:14	46-60	Female	18-25	Female	Other	25.7399	78.0616	Anonymous	Under Investigation	Yes	High	11	2020	2
+CR1328	Punjab	Patiala	Domestic Violence	24-11-2020	07:08	36-45	Male	18-25	Female	Poison	20.1684	89.3875	Anonymous	Open	No	Low	11	2020	4
+CR1329	Punjab	Jalandhar	Murder	25-11-2020	15:09	60+	Male	60+	Female	Poison	15.1842	81.1143	Citizen	Under Investigation	No	High	11	2020	7
+CR1330	Punjab	Bathinda	Domestic Violence	26-11-2020	14:47	36-45	Male	18-25	Male	Knife	18.3232	74.5135	Citizen	Closed	No	High	11	2020	4
+CR1331	Karnataka	Mangalore	Assault	27-11-2020	19:23	26-35	Male	26-35	Female	Poison	29.9775	81.1207	Police	Open	Yes	Medium	11	2020	4
+CR1332	West Bengal	Howrah	Fraud	28-11-2020	13:44	<18	Male	<18	Male	Gun	8.4174	72.0849	Anonymous	Under Investigation	Yes	High	11	2020	6
+CR1333	Kerala	Alappuzha	Fraud	29-11-2020	17:58	18-25	Male	18-25	Female	Poison	11.3661	73.1152	Police	Closed	No	Medium	11	2020	6
+CR1334	Punjab	Moga	Kidnapping	30-11-2020	15:48	26-35	Female	<18	Male	None	9.3341	82.4527	Anonymous	Closed	Yes	High	11	2020	3
+CR1335	Punjab	Amritsar	Robbery	01-12-2020	17:51	<18	Male	18-25	Female	Poison	9.1811	80.1488	Citizen	Open	Yes	Low	12	2020	9
+CR1336	Karnataka	Bengaluru	Fraud	02-12-2020	21:52	26-35	Female	46-60	Female	Knife	32.8084	94.5305	Police	Open	Yes	Low	12	2020	2
+CR1337	Punjab	Jalandhar	Robbery	03-12-2020	06:48	<18	Male	18-25	Female	None	28.4061	78.5094	Anonymous	Open	Yes	High	12	2020	6
+CR1338	Delhi	Dwarka	Murder	04-12-2020	07:43	<18	Male	46-60	Male	Poison	21.751	84.8371	Citizen	Under Investigation	No	Low	12	2020	7
+CR1339	Maharashtra	Mumbai	Fraud	05-12-2020	19:55	46-60	Female	<18	Female	Blunt Object	10.8372	86.3357	Citizen	Open	No	Low	12	2020	9
+CR1340	West Bengal	Durgapur	Cyber Crime	06-12-2020	02:33	60+	Female	46-60	Female	Other	22.2569	68.3797	Police	Open	Yes	High	12	2020	3
+CR1341	Karnataka	Ballari	Burglary	07-12-2020	14:33	36-45	Female	<18	Male	None	21.7307	87.2426	Police	Open	No	High	12	2020	3
+CR1342	Tamil Nadu	Coimbatore	Domestic Violence	08-12-2020	22:23	26-35	Male	60+	Female	Poison	13.0229	73.163	Police	Open	Yes	Medium	12	2020	7
+CR1343	Kerala	Thiruvananthapuram	Fraud	09-12-2020	02:58	46-60	Male	36-45	Male	Gun	20.5817	95.871	Citizen	Open	No	High	12	2020	4
+CR1344	Maharashtra	Aurangabad	Domestic Violence	10-12-2020	18:07	26-35	Female	18-25	Male	Gun	19.5566	72.3112	Police	Closed	No	High	12	2020	8
+CR1345	Punjab	Patiala	Burglary	11-12-2020	01:53	60+	Female	26-35	Female	Blunt Object	25.8597	80.0241	Citizen	Under Investigation	Yes	Medium	12	2020	7
+CR1346	Gujarat	Ahmedabad	Drug Trafficking	12-12-2020	17:57	26-35	Female	26-35	Female	Knife	26.4177	70.4751	Anonymous	Closed	No	Low	12	2020	5
+CR1347	Karnataka	Shivamogga	Drug Trafficking	13-12-2020	16:12	<18	Female	36-45	Male	Other	9.3138	96.9094	Citizen	Closed	No	High	12	2020	7
+CR1348	Bihar	Muzaffarpur	Fraud	14-12-2020	18:34	<18	Female	60+	Male	Blunt Object	18.8638	82.5637	Police	Under Investigation	Yes	High	12	2020	3
+CR1349	Maharashtra	Aurangabad	Robbery	15-12-2020	04:10	46-60	Female	<18	Male	Gun	26.1499	85.2662	Anonymous	Closed	No	High	12	2020	2
+CR1350	Gujarat	Gandhinagar	Burglary	16-12-2020	10:54	18-25	Male	46-60	Female	Blunt Object	22.591	69.9452	Police	Open	Yes	Medium	12	2020	6
+CR1351	Uttar Pradesh	Kanpur	Cyber Crime	17-12-2020	16:28	18-25	Female	18-25	Male	Gun	32.8382	89.7489	Citizen	Closed	No	Medium	12	2020	2
+CR1352	Gujarat	Rajkot	Drug Trafficking	18-12-2020	03:43	36-45	Male	26-35	Male	Other	27.1021	74.0873	Citizen	Open	Yes	High	12	2020	3
+CR1353	Kerala	Kottayam	Domestic Violence	19-12-2020	06:45	18-25	Male	60+	Male	Other	12.7251	94.0436	Citizen	Under Investigation	Yes	High	12	2020	6
+CR1354	Gujarat	Bhavnagar	Domestic Violence	20-12-2020	18:31	26-35	Male	18-25	Female	Gun	10.0465	73.949	Police	Closed	Yes	High	12	2020	5
+CR1355	Kerala	Thiruvananthapuram	Assault	21-12-2020	02:57	46-60	Male	26-35	Male	Knife	26.6302	73.5299	Citizen	Under Investigation	No	High	12	2020	8
+CR1356	Gujarat	Jamnagar	Robbery	22-12-2020	16:28	46-60	Male	60+	Male	Blunt Object	8.7688	69.0599	Police	Closed	No	High	12	2020	9
+CR1357	Karnataka	Bengaluru	Kidnapping	23-12-2020	01:29	36-45	Female	46-60	Female	Gun	24.9875	81.6899	Citizen	Closed	Yes	High	12	2020	3
+CR1358	Kerala	Palakkad	Domestic Violence	24-12-2020	04:32	<18	Female	36-45	Female	Gun	35.2667	84.3804	Citizen	Closed	No	Medium	12	2020	3
+CR1359	Delhi	Shahdara	Cyber Crime	25-12-2020	13:29	<18	Female	46-60	Male	Gun	24.6888	69.9056	Citizen	Open	No	Medium	12	2020	3
+CR1360	West Bengal	Kharagpur	Assault	26-12-2020	18:03	46-60	Female	<18	Male	Knife	19.2569	90.4903	Anonymous	Under Investigation	Yes	Medium	12	2020	6
+CR1361	Maharashtra	Nashik	Domestic Violence	27-12-2020	17:29	46-60	Male	46-60	Male	Poison	26.6554	81.1454	Police	Closed	Yes	High	12	2020	1
+CR1362	Bihar	Purnia	Domestic Violence	28-12-2020	21:51	26-35	Female	<18	Male	Knife	21.2893	83.2073	Police	Under Investigation	No	High	12	2020	7
+CR1363	Uttar Pradesh	Prayagraj	Robbery	29-12-2020	09:46	46-60	Female	60+	Female	Knife	23.8229	80.7821	Citizen	Closed	Yes	Medium	12	2020	1
+CR1364	Maharashtra	Aurangabad	Murder	30-12-2020	00:25	<18	Female	<18	Male	Poison	35.3025	79.6221	Police	Open	No	Low	12	2020	5
+CR1365	Uttar Pradesh	Varanasi	Robbery	31-12-2020	08:52	46-60	Female	26-35	Male	None	19.197	84.2296	Anonymous	Under Investigation	No	Low	12	2020	8
+CR1366	Karnataka	Davangere	Drug Trafficking	01-01-2021	00:47	36-45	Male	36-45	Female	Blunt Object	35.8745	72.502	Anonymous	Closed	No	Medium	1	2021	4
+CR1367	West Bengal	Howrah	Assault	02-01-2021	06:37	60+	Female	46-60	Male	None	34.2552	73.2759	Anonymous	Closed	Yes	Medium	1	2021	5
+CR1368	Tamil Nadu	Tirunelveli	Fraud	03-01-2021	02:02	<18	Male	46-60	Female	Knife	13.6779	92.9918	Police	Open	Yes	High	1	2021	4
+CR1369	Gujarat	Junagadh	Drug Trafficking	04-01-2021	13:22	46-60	Male	18-25	Male	Knife	10.0115	95.4373	Anonymous	Open	Yes	Low	1	2021	4
+CR1370	Uttar Pradesh	Meerut	Robbery	05-01-2021	22:04	46-60	Female	26-35	Female	Knife	10.9226	78.826	Police	Open	No	Medium	1	2021	8
+CR1371	West Bengal	Howrah	Fraud	06-01-2021	17:03	18-25	Male	26-35	Male	Blunt Object	8.5284	75.8516	Citizen	Closed	Yes	Medium	1	2021	2
+CR1372	West Bengal	Kharagpur	Burglary	07-01-2021	02:59	60+	Female	<18	Male	Other	10.7388	86.676	Police	Under Investigation	No	Low	1	2021	1
+CR1373	Bihar	Gaya	Theft	08-01-2021	15:02	26-35	Female	46-60	Male	Other	27.8072	79.8533	Anonymous	Open	No	Low	1	2021	3
+CR1374	Maharashtra	Nagpur	Theft	09-01-2021	09:26	26-35	Female	60+	Female	Blunt Object	10.0645	68.7362	Citizen	Open	Yes	Low	1	2021	9
+CR1375	Tamil Nadu	Salem	Cyber Crime	10-01-2021	05:49	46-60	Male	60+	Female	Knife	17.2503	72.5284	Anonymous	Closed	No	Medium	1	2021	4
+CR1376	Bihar	Gaya	Robbery	11-01-2021	04:49	26-35	Female	<18	Female	Blunt Object	32.5014	88.7632	Citizen	Open	Yes	High	1	2021	5
+CR1377	Maharashtra	Nagpur	Drug Trafficking	12-01-2021	20:46	60+	Female	60+	Male	Poison	8.6749	87.1088	Anonymous	Under Investigation	Yes	High	1	2021	2
+CR1378	Maharashtra	Pune	Burglary	13-01-2021	20:26	46-60	Male	<18	Female	Poison	31.6196	68.7858	Police	Under Investigation	Yes	High	1	2021	4
+CR1379	Punjab	Moga	Theft	14-01-2021	11:57	18-25	Female	26-35	Female	Knife	16.1738	74.4372	Citizen	Closed	Yes	High	1	2021	2
+CR1380	West Bengal	Durgapur	Drug Trafficking	15-01-2021	12:28	46-60	Female	<18	Male	Gun	11.4268	74.7012	Citizen	Under Investigation	No	High	1	2021	2
+CR1381	Maharashtra	Nashik	Domestic Violence	16-01-2021	12:24	36-45	Female	18-25	Male	Other	28.2054	87.4849	Anonymous	Open	No	High	1	2021	4
+CR1382	Maharashtra	Nagpur	Kidnapping	17-01-2021	02:43	26-35	Male	18-25	Male	Poison	26.2393	68.5716	Police	Under Investigation	Yes	Low	1	2021	6
+CR1383	Delhi	East Delhi	Murder	18-01-2021	21:55	46-60	Female	46-60	Female	Poison	33.4467	71.0191	Police	Open	No	Medium	1	2021	7
+CR1384	Delhi	South Delhi	Assault	19-01-2021	17:08	36-45	Female	46-60	Female	Poison	29.3171	91.1976	Citizen	Closed	No	High	1	2021	3
+CR1385	Karnataka	Ballari	Robbery	20-01-2021	20:55	<18	Male	46-60	Male	None	31.3009	73.1778	Citizen	Open	Yes	Low	1	2021	3
+CR1386	Kerala	Palakkad	Domestic Violence	21-01-2021	11:07	<18	Female	36-45	Female	Gun	16.179	86.9296	Police	Under Investigation	Yes	High	1	2021	6
+CR1387	Delhi	Shahdara	Kidnapping	22-01-2021	05:34	18-25	Male	36-45	Female	Poison	13.1457	74.9073	Citizen	Closed	No	High	1	2021	3
+CR1388	Gujarat	Vadodara	Assault	23-01-2021	12:33	18-25	Female	60+	Female	None	29.7678	70.8838	Citizen	Closed	Yes	High	1	2021	2
+CR1389	Bihar	Muzaffarpur	Murder	24-01-2021	04:46	<18	Male	46-60	Female	Knife	31.3982	75.052	Police	Open	Yes	Low	1	2021	8
+CR1390	Gujarat	Gandhinagar	Fraud	25-01-2021	07:53	26-35	Female	26-35	Male	Other	36.7246	88.9457	Police	Open	Yes	Medium	1	2021	5
+CR1391	Bihar	Muzaffarpur	Theft	26-01-2021	00:48	18-25	Male	36-45	Female	None	19.9659	92.8152	Anonymous	Under Investigation	No	Low	1	2021	1
+CR1392	Maharashtra	Aurangabad	Theft	27-01-2021	00:19	36-45	Female	46-60	Male	None	18.7885	92.0764	Police	Open	Yes	High	1	2021	3
+CR1393	Uttar Pradesh	Bareilly	Robbery	28-01-2021	14:43	18-25	Female	<18	Female	Gun	30.516	79.5183	Citizen	Under Investigation	No	High	1	2021	8
+CR1394	Tamil Nadu	Erode	Domestic Violence	29-01-2021	23:34	46-60	Female	36-45	Male	Poison	17.8833	87.3745	Citizen	Closed	No	High	1	2021	4
+CR1395	Karnataka	Mangalore	Cyber Crime	30-01-2021	13:34	18-25	Male	18-25	Male	Gun	34.992	73.9445	Anonymous	Open	No	Low	1	2021	7
+CR1396	Delhi	North Delhi	Murder	31-01-2021	12:52	18-25	Male	26-35	Female	Gun	32.894	76.5013	Citizen	Under Investigation	No	High	1	2021	2
+CR1397	Uttar Pradesh	Lucknow	Cyber Crime	01-02-2021	07:15	60+	Male	46-60	Male	None	20.4408	93.9937	Police	Closed	No	High	2	2021	7
+CR1398	Bihar	Darbhanga	Assault	02-02-2021	14:22	60+	Male	26-35	Male	Poison	29.7753	68.3771	Anonymous	Under Investigation	Yes	Medium	2	2021	5
+CR1399	Delhi	East Delhi	Robbery	03-02-2021	04:17	46-60	Male	60+	Male	Gun	29.8817	70.4797	Citizen	Open	No	Medium	2	2021	5
+CR1400	Delhi	East Delhi	Burglary	04-02-2021	06:59	<18	Male	36-45	Male	Poison	10.9906	74.0287	Anonymous	Closed	Yes	High	2	2021	6
+CR1401	Karnataka	Mangalore	Theft	05-02-2021	23:48	60+	Male	60+	Female	Other	34.174	68.7694	Citizen	Closed	No	High	2	2021	9
+CR1402	Delhi	West Delhi	Fraud	06-02-2021	03:02	46-60	Male	<18	Female	Blunt Object	22.6523	73.2616	Anonymous	Under Investigation	No	Low	2	2021	6
+CR1403	Gujarat	Junagadh	Murder	07-02-2021	21:26	60+	Female	36-45	Male	Knife	31.9673	84.9082	Anonymous	Under Investigation	No	High	2	2021	8
+CR1404	West Bengal	Siliguri	Fraud	08-02-2021	19:49	60+	Female	<18	Male	Knife	17.2814	80.2213	Anonymous	Closed	Yes	Low	2	2021	7
+CR1405	Kerala	Alappuzha	Assault	09-02-2021	00:15	60+	Female	60+	Male	Gun	33.9702	93.8875	Police	Under Investigation	Yes	Medium	2	2021	9
+CR1406	Tamil Nadu	Coimbatore	Drug Trafficking	10-02-2021	06:04	<18	Male	60+	Male	Gun	19.2868	91.7059	Citizen	Under Investigation	Yes	Medium	2	2021	4
+CR1407	Uttar Pradesh	Prayagraj	Cyber Crime	11-02-2021	03:38	60+	Male	60+	Female	None	8.3143	77.9127	Police	Closed	No	Low	2	2021	2
+CR1408	Bihar	Patna	Theft	12-02-2021	01:28	18-25	Female	<18	Male	Knife	34.2561	75.5233	Citizen	Closed	Yes	Low	2	2021	7
+CR1409	Maharashtra	Nashik	Cyber Crime	13-02-2021	19:43	46-60	Male	26-35	Female	Blunt Object	10.6473	79.0111	Anonymous	Closed	Yes	Medium	2	2021	6
+CR1410	Punjab	Jalandhar	Robbery	14-02-2021	22:55	46-60	Male	18-25	Female	None	17.2601	85.1186	Citizen	Under Investigation	Yes	High	2	2021	1
+CR1411	West Bengal	Siliguri	Assault	15-02-2021	01:15	46-60	Female	60+	Male	Gun	35.5518	75.7738	Police	Open	Yes	Low	2	2021	9
+CR1412	Bihar	Patna	Fraud	16-02-2021	23:02	46-60	Female	<18	Male	Knife	35.5676	86.1003	Citizen	Closed	No	High	2	2021	9
+CR1413	Karnataka	Belagavi	Kidnapping	17-02-2021	12:28	26-35	Female	18-25	Male	Other	24.6297	79.8729	Citizen	Closed	Yes	Medium	2	2021	2
+CR1414	Kerala	Kollam	Robbery	18-02-2021	07:34	36-45	Male	36-45	Female	Poison	26.3233	84.0094	Citizen	Under Investigation	Yes	High	2	2021	3
+CR1415	Tamil Nadu	Madurai	Fraud	19-02-2021	06:48	18-25	Male	26-35	Female	Gun	21.0049	80.6477	Citizen	Under Investigation	No	Medium	2	2021	5
+CR1416	Karnataka	Shivamogga	Kidnapping	20-02-2021	01:08	26-35	Female	18-25	Female	Poison	16.5031	76.5395	Police	Closed	No	High	2	2021	5
+CR1417	Delhi	North Delhi	Theft	21-02-2021	16:18	26-35	Male	26-35	Female	Blunt Object	17.5313	95.5051	Citizen	Under Investigation	No	Low	2	2021	1
+CR1418	Punjab	Moga	Drug Trafficking	22-02-2021	07:52	36-45	Male	46-60	Female	Blunt Object	27.503	90.1446	Anonymous	Closed	No	High	2	2021	8
+CR1419	Tamil Nadu	Erode	Theft	23-02-2021	23:36	60+	Female	26-35	Female	None	29.8189	72.0633	Anonymous	Under Investigation	Yes	Low	2	2021	8
+CR1420	Delhi	Central Delhi	Cyber Crime	24-02-2021	10:36	<18	Male	60+	Male	Blunt Object	30.9558	93.1856	Police	Under Investigation	Yes	High	2	2021	4
+CR1421	Bihar	Darbhanga	Cyber Crime	25-02-2021	19:49	36-45	Male	26-35	Male	None	30.8989	82.1355	Police	Closed	No	High	2	2021	7
+CR1422	Kerala	Alappuzha	Drug Trafficking	26-02-2021	21:52	18-25	Male	<18	Female	Blunt Object	10.645	93.942	Citizen	Open	No	Low	2	2021	3
+CR1423	Bihar	Begusarai	Cyber Crime	27-02-2021	10:15	60+	Female	26-35	Male	Blunt Object	22.3382	91.1958	Police	Under Investigation	No	Medium	2	2021	6
+CR1424	Delhi	Dwarka	Burglary	28-02-2021	09:56	26-35	Female	36-45	Female	Gun	9.6692	80.3312	Anonymous	Closed	No	Low	2	2021	9
+CR1425	Karnataka	Mangalore	Fraud	01-03-2021	04:42	60+	Female	<18	Female	Blunt Object	23.9363	68.6516	Anonymous	Open	No	High	3	2021	1
+CR1426	Bihar	Darbhanga	Kidnapping	02-03-2021	16:14	18-25	Male	26-35	Male	Knife	20.8044	75.7916	Anonymous	Under Investigation	Yes	Medium	3	2021	5
+CR1427	Tamil Nadu	Salem	Drug Trafficking	03-03-2021	13:19	<18	Female	36-45	Female	Blunt Object	33.7434	83.7074	Citizen	Closed	No	High	3	2021	4
+CR1428	West Bengal	Kharagpur	Robbery	04-03-2021	08:03	46-60	Female	<18	Female	Knife	18.1765	86.3709	Citizen	Under Investigation	No	Low	3	2021	8
+CR1429	West Bengal	Durgapur	Theft	05-03-2021	17:37	46-60	Male	<18	Female	Other	11.3949	75.4787	Citizen	Open	Yes	High	3	2021	1
+CR1430	Kerala	Palakkad	Murder	06-03-2021	23:58	46-60	Male	36-45	Female	Knife	12.1468	72.0413	Citizen	Open	No	Medium	3	2021	9
+CR1431	Delhi	North Delhi	Burglary	07-03-2021	05:40	26-35	Female	36-45	Male	Other	30.0838	92.213	Police	Under Investigation	No	Medium	3	2021	6
+CR1432	Kerala	Kollam	Murder	08-03-2021	21:27	36-45	Male	18-25	Male	Gun	25.9283	96.5477	Police	Open	Yes	Low	3	2021	4
+CR1433	Gujarat	Surat	Kidnapping	09-03-2021	17:31	26-35	Female	36-45	Male	None	10.9326	83.245	Police	Closed	No	Low	3	2021	9
+CR1434	Uttar Pradesh	Kanpur	Murder	10-03-2021	01:22	<18	Male	18-25	Male	Knife	10.4391	72.9787	Anonymous	Closed	Yes	Low	3	2021	5
+CR1435	Tamil Nadu	Vellore	Murder	11-03-2021	20:42	36-45	Male	46-60	Female	Blunt Object	28.3281	75.8969	Police	Under Investigation	Yes	Medium	3	2021	5
+CR1436	Karnataka	Mysuru	Burglary	12-03-2021	12:50	18-25	Male	60+	Male	Other	10.1101	68.5333	Citizen	Under Investigation	Yes	High	3	2021	5
+CR1437	Punjab	Hoshiarpur	Theft	13-03-2021	16:20	26-35	Male	26-35	Female	Blunt Object	31.8339	94.5147	Police	Open	No	Medium	3	2021	1
+CR1438	Delhi	Shahdara	Cyber Crime	14-03-2021	22:26	18-25	Female	<18	Male	Blunt Object	28.481	71.4148	Police	Under Investigation	Yes	High	3	2021	1
+CR1439	Punjab	Pathankot	Domestic Violence	15-03-2021	13:09	18-25	Female	18-25	Male	Poison	10.3591	84.719	Anonymous	Closed	Yes	Medium	3	2021	8
+CR1440	Bihar	Begusarai	Assault	16-03-2021	09:24	46-60	Female	26-35	Female	Gun	10.4603	75.9476	Citizen	Open	Yes	Low	3	2021	8
+CR1441	Gujarat	Bhavnagar	Murder	17-03-2021	05:48	26-35	Male	36-45	Female	None	36.6125	84.0712	Anonymous	Open	Yes	Low	3	2021	6
+CR1442	Uttar Pradesh	Prayagraj	Fraud	18-03-2021	17:30	36-45	Male	36-45	Female	Blunt Object	18.8539	86.8912	Citizen	Closed	No	Low	3	2021	4
+CR1443	Gujarat	Rajkot	Kidnapping	19-03-2021	07:54	36-45	Male	26-35	Male	Knife	18.7486	92.0625	Police	Under Investigation	No	High	3	2021	2
+CR1444	Punjab	Moga	Kidnapping	20-03-2021	07:19	26-35	Male	36-45	Male	Other	31.5712	73.9862	Police	Under Investigation	No	High	3	2021	2
+CR1445	Bihar	Gaya	Domestic Violence	21-03-2021	22:09	26-35	Female	46-60	Female	Gun	35.4702	68.3189	Police	Open	No	High	3	2021	9
+CR1446	West Bengal	Durgapur	Theft	22-03-2021	14:58	46-60	Female	<18	Female	None	36.594	71.9697	Citizen	Under Investigation	No	High	3	2021	5
+CR1447	Uttar Pradesh	Bareilly	Murder	23-03-2021	01:35	<18	Male	46-60	Male	Other	29.848	94.1005	Anonymous	Open	No	High	3	2021	4
+CR1448	Punjab	Jalandhar	Fraud	24-03-2021	13:26	<18	Male	18-25	Male	Knife	18.9115	93.3428	Anonymous	Under Investigation	No	Low	3	2021	1
+CR1449	Uttar Pradesh	Varanasi	Robbery	25-03-2021	17:33	46-60	Male	26-35	Male	Poison	10.4215	85.325	Anonymous	Closed	Yes	Low	3	2021	7
+CR1450	Punjab	Moga	Theft	26-03-2021	04:24	26-35	Male	46-60	Female	Knife	30.5373	85.415	Citizen	Under Investigation	Yes	Low	3	2021	3
+CR1451	West Bengal	Howrah	Assault	27-03-2021	07:16	<18	Female	60+	Male	Blunt Object	24.1937	87.2861	Citizen	Closed	Yes	Low	3	2021	6
+CR1452	Delhi	Central Delhi	Theft	28-03-2021	06:21	60+	Female	18-25	Female	Other	20.3024	73.0858	Citizen	Open	No	Low	3	2021	5
+CR1453	Karnataka	Davangere	Drug Trafficking	29-03-2021	20:05	26-35	Male	36-45	Male	None	34.2843	94.5179	Anonymous	Open	No	High	3	2021	5
+CR1454	Karnataka	Bengaluru	Cyber Crime	30-03-2021	14:54	<18	Male	46-60	Male	None	11.2247	80.1443	Citizen	Closed	Yes	High	3	2021	5
+CR1455	Bihar	Bhagalpur	Drug Trafficking	31-03-2021	11:05	60+	Male	<18	Male	Poison	22.2861	79.111	Citizen	Open	Yes	High	3	2021	1
+CR1456	West Bengal	Malda	Cyber Crime	01-04-2021	17:46	18-25	Male	<18	Female	Poison	8.3293	83.0486	Anonymous	Open	Yes	High	4	2021	1
+CR1457	Uttar Pradesh	Agra	Robbery	02-04-2021	06:03	46-60	Male	<18	Female	Gun	21.5912	69.362	Citizen	Closed	No	Medium	4	2021	3
+CR1458	Bihar	Nalanda	Murder	03-04-2021	08:24	<18	Female	46-60	Male	Knife	9.6328	72.8222	Anonymous	Closed	No	High	4	2021	4
+CR1459	Karnataka	Hubballi	Assault	04-04-2021	21:38	36-45	Male	46-60	Female	Knife	11.4457	89.403	Anonymous	Under Investigation	No	Low	4	2021	5
+CR1460	Tamil Nadu	Madurai	Burglary	05-04-2021	19:02	<18	Male	<18	Male	Gun	11.4083	70.4012	Police	Closed	No	Low	4	2021	2
+CR1461	Karnataka	Belagavi	Murder	06-04-2021	02:12	60+	Male	36-45	Male	Other	26.8271	85.4914	Anonymous	Closed	Yes	Medium	4	2021	8
+CR1462	Karnataka	Bengaluru	Domestic Violence	07-04-2021	18:46	18-25	Female	18-25	Female	Other	29.6353	75.1151	Police	Open	No	Low	4	2021	2
+CR1463	Maharashtra	Solapur	Burglary	08-04-2021	21:35	36-45	Male	60+	Male	Knife	24.9177	79.2896	Citizen	Under Investigation	Yes	Medium	4	2021	9
+CR1464	Uttar Pradesh	Gorakhpur	Assault	09-04-2021	06:30	18-25	Female	26-35	Male	Poison	35.903	76.3721	Police	Closed	No	Medium	4	2021	2
+CR1465	Kerala	Alappuzha	Burglary	10-04-2021	06:55	26-35	Male	26-35	Male	Blunt Object	18.8712	78.3145	Anonymous	Open	Yes	High	4	2021	9
+CR1466	Karnataka	Davangere	Domestic Violence	11-04-2021	10:19	60+	Female	46-60	Female	Gun	16.2857	88.8523	Anonymous	Open	No	Medium	4	2021	7
+CR1467	Bihar	Begusarai	Murder	12-04-2021	00:13	<18	Male	46-60	Female	Blunt Object	33.1894	76.6165	Anonymous	Under Investigation	Yes	Medium	4	2021	8
+CR1468	West Bengal	Siliguri	Domestic Violence	13-04-2021	06:47	26-35	Male	<18	Female	Gun	14.4843	84.4257	Citizen	Under Investigation	Yes	Low	4	2021	2
+CR1469	Tamil Nadu	Madurai	Burglary	14-04-2021	03:47	18-25	Male	26-35	Female	Blunt Object	35.9335	81.8055	Anonymous	Closed	Yes	Medium	4	2021	7
+CR1470	Delhi	North Delhi	Drug Trafficking	15-04-2021	15:58	46-60	Male	60+	Female	Gun	8.3525	87.2465	Police	Open	Yes	High	4	2021	6
+CR1471	Uttar Pradesh	Meerut	Fraud	16-04-2021	07:44	18-25	Male	60+	Male	Poison	36.1265	95.1681	Police	Closed	Yes	High	4	2021	4
+CR1472	Delhi	East Delhi	Fraud	17-04-2021	19:45	36-45	Male	36-45	Female	None	9.2516	89.2446	Anonymous	Open	No	Low	4	2021	7
+CR1473	Karnataka	Bengaluru	Drug Trafficking	18-04-2021	06:25	46-60	Male	46-60	Male	Knife	33.8432	74.2333	Citizen	Open	No	Low	4	2021	4
+CR1474	Delhi	Rohini	Cyber Crime	19-04-2021	07:35	<18	Female	26-35	Male	Blunt Object	23.3033	68.9043	Anonymous	Open	Yes	Medium	4	2021	2
+CR1475	Gujarat	Rajkot	Domestic Violence	20-04-2021	10:49	26-35	Female	36-45	Male	None	36.796	75.6057	Citizen	Open	No	Low	4	2021	7
+CR1476	Uttar Pradesh	Lucknow	Murder	21-04-2021	09:24	<18	Male	60+	Male	None	10.1401	85.2573	Citizen	Closed	No	Low	4	2021	8
+CR1477	Bihar	Gaya	Theft	22-04-2021	14:34	18-25	Male	<18	Female	Blunt Object	24.0618	69.4913	Citizen	Under Investigation	Yes	Low	4	2021	2
+CR1478	Punjab	Ludhiana	Kidnapping	23-04-2021	20:22	46-60	Female	26-35	Female	Other	36.1098	82.3946	Anonymous	Open	Yes	Low	4	2021	5
+CR1479	West Bengal	Kharagpur	Domestic Violence	24-04-2021	09:16	<18	Female	36-45	Female	Gun	23.1698	85.3084	Anonymous	Under Investigation	No	High	4	2021	1
+CR1480	Maharashtra	Kolhapur	Cyber Crime	25-04-2021	11:32	46-60	Female	<18	Male	Gun	26.2526	77.6931	Anonymous	Closed	No	High	4	2021	7
+CR1481	Tamil Nadu	Erode	Burglary	26-04-2021	15:29	46-60	Female	60+	Female	None	28.1767	90.3565	Police	Open	Yes	High	4	2021	8
+CR1482	Maharashtra	Kolhapur	Theft	27-04-2021	03:51	60+	Female	60+	Male	None	21.1817	71.0913	Police	Under Investigation	Yes	High	4	2021	6
+CR1483	West Bengal	Howrah	Kidnapping	28-04-2021	23:30	26-35	Female	26-35	Male	Knife	26.1992	70.179	Citizen	Closed	Yes	Low	4	2021	5
+CR1484	Punjab	Pathankot	Burglary	29-04-2021	10:58	<18	Male	36-45	Male	Other	24.9451	89.1175	Citizen	Open	Yes	High	4	2021	6
+CR1485	Gujarat	Bhavnagar	Kidnapping	30-04-2021	06:23	<18	Female	60+	Female	None	34.1336	82.3692	Police	Closed	No	Medium	4	2021	2
+CR1486	Delhi	East Delhi	Fraud	01-05-2021	10:26	26-35	Female	18-25	Male	None	9.3179	87.9637	Citizen	Under Investigation	No	High	5	2021	1
+CR1487	West Bengal	Darjeeling	Kidnapping	02-05-2021	01:36	46-60	Male	36-45	Male	Gun	16.1479	80.61	Anonymous	Closed	No	Low	5	2021	7
+CR1488	Uttar Pradesh	Bareilly	Burglary	03-05-2021	07:47	<18	Female	46-60	Male	Other	35.5619	75.1457	Police	Closed	No	Low	5	2021	7
+CR1489	Bihar	Patna	Theft	04-05-2021	04:01	18-25	Male	<18	Male	Gun	33.8176	91.754	Police	Closed	Yes	High	5	2021	2
+CR1490	Karnataka	Mysuru	Domestic Violence	05-05-2021	08:35	60+	Male	26-35	Male	None	21.214	91.1831	Police	Open	No	Low	5	2021	2
+CR1491	Karnataka	Belagavi	Burglary	06-05-2021	18:37	<18	Female	36-45	Male	Poison	25.9838	88.1462	Anonymous	Closed	Yes	High	5	2021	1
+CR1492	Delhi	North Delhi	Drug Trafficking	07-05-2021	23:26	46-60	Female	60+	Female	None	16.0441	75.8922	Anonymous	Under Investigation	Yes	High	5	2021	8
+CR1493	Tamil Nadu	Vellore	Robbery	08-05-2021	09:09	46-60	Female	36-45	Female	Poison	13.4555	85.1167	Anonymous	Open	Yes	Low	5	2021	8
+CR1494	Maharashtra	Aurangabad	Drug Trafficking	09-05-2021	06:21	<18	Female	26-35	Female	Blunt Object	21.4473	78.4682	Citizen	Closed	No	High	5	2021	1
+CR1495	Bihar	Nalanda	Drug Trafficking	10-05-2021	07:24	60+	Female	60+	Female	Blunt Object	18.2472	70.6559	Police	Closed	No	Medium	5	2021	8
+CR1496	Delhi	Central Delhi	Theft	11-05-2021	18:53	<18	Female	60+	Female	Gun	24.926	94.6021	Citizen	Closed	No	High	5	2021	9
+CR1497	Kerala	Thrissur	Kidnapping	12-05-2021	07:31	36-45	Female	46-60	Female	Poison	10.2543	71.9677	Citizen	Under Investigation	Yes	Low	5	2021	4
+CR1498	Delhi	Dwarka	Burglary	13-05-2021	17:41	<18	Male	18-25	Female	Other	36.2574	95.5569	Police	Under Investigation	Yes	Low	5	2021	1
+CR1499	Kerala	Kottayam	Domestic Violence	14-05-2021	21:21	36-45	Female	60+	Female	Gun	36.6001	80.9342	Anonymous	Open	No	Low	5	2021	1
